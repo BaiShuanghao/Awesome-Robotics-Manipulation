@@ -64,6 +64,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**](https://arxiv.org/abs/2610.02459) | arXiv | 2026-10-01 | [Project](https://openrua.sh/) ![Star](https://img.shields.io/github/stars/terminalworld/OpenRUA?style=social&label=Star) [GitHub](https://github.com/terminalworld/OpenRUA) | |
 | [**InterEvolve: Test-Time Evolution of Reward Programs for Humanoid Loco-Manipulation**](https://arxiv.org/abs/2610.02196) | arXiv | 2026-10-01 | [Project](https://sirui-xu.github.io/InterEvolve/) | |
 | [**Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools**](https://arxiv.org/abs/2609.39018) | arXiv | 2026-09-30 | - | |
 | [**WorldLine: Action-Driven Visual Simulation for Robotic Manipulation**](https://arxiv.org/abs/2609.38059) | arXiv | 2026-09-29 | ![Star](https://img.shields.io/github/stars/Zhengsh123/WorldLine?style=social&label=Star) [GitHub](https://github.com/Zhengsh123/WorldLine) | |
