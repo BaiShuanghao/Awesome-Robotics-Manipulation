@@ -708,6 +708,7 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**unitree-urdf-mjcf-drift-auditor: Zero-dependency URDF vs. MJCF joint-origin, mass, and deploy.yaml drift auditor**](https://github.com/zbrteamo/unitree-urdf-mjcf-drift-auditor) | - | 2026-12-02 | [GitHub](https://github.com/zbrteamo/unitree-urdf-mjcf-drift-auditor) |
 | [**so101-nexus: Full-stack robot learning for the SO-101 arm**](https://github.com/johnsutor/so101-nexus) | - | 2026-02-22 | [Github](https://github.com/johnsutor/so101-nexus) |
 | [**Robot Learning: A Tutorial**](https://arxiv.org/abs/2510.12403) | arXiv | 2025-10-14 | ![Star](https://img.shields.io/github/stars/huggingface/lerobot?style=social&label=Star) [GitHub](https://github.com/huggingface/lerobot) | |
 
