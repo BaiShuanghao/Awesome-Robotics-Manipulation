@@ -228,6 +228,7 @@ For learning-based action modeling, we further organize existing methods into th
 <!-- ------- 2 - Benchmarks ------- -->
 ## 📊 Awesome Simulators, Benchmarks and Datasets
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 <!-- ------- 2.1 - Grasp Datasets ------- -->
 ### Grasp Datasets
 <!-- |  Title  |   Venue  |   Date   |   Code   |   Notes  |
