@@ -64,7 +64,10 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**](https://arxiv.org/abs/2612.16912) | arXiv | 2026-12-10 | [Project](https://123qwedsa123.github.io/CodeScaff/) | |
+| [**LEAP: Lean as Policy for Verifiable Robot Control**](https://arxiv.org/abs/2611.36564) | arXiv | 2026-11-26 | ![Star](https://img.shields.io/github/stars/WeichenFan/LEAP?style=social&label=Star) [GitHub](https://github.com/WeichenFan/LEAP) | |
 | [**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**](https://arxiv.org/abs/2610.02459) | arXiv | 2026-10-01 | [Project](https://openrua.sh/) ![Star](https://img.shields.io/github/stars/terminalworld/OpenRUA?style=social&label=Star) [GitHub](https://github.com/terminalworld/OpenRUA) | |
+| [**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**](https://arxiv.org/abs/2611.40331) | arXiv | 2026-11-30 | ![Star](https://img.shields.io/github/stars/Jianghanxiao/pixel-code-policy-repo?style=social&label=Star) [GitHub](https://github.com/Jianghanxiao/pixel-code-policy-repo) | |
 | [**InterEvolve: Test-Time Evolution of Reward Programs for Humanoid Loco-Manipulation**](https://arxiv.org/abs/2610.02196) | arXiv | 2026-10-01 | [Project](https://sirui-xu.github.io/InterEvolve/) | |
 | [**Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools**](https://arxiv.org/abs/2609.39018) | arXiv | 2026-09-30 | - | |
 | [**WorldLine: Action-Driven Visual Simulation for Robotic Manipulation**](https://arxiv.org/abs/2609.38059) | arXiv | 2026-09-29 | ![Star](https://img.shields.io/github/stars/Zhengsh123/WorldLine?style=social&label=Star) [GitHub](https://github.com/Zhengsh123/WorldLine) | |
@@ -127,6 +130,7 @@
 | [**From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment**](https://arxiv.org/abs/2502.01828) | RSS 2025 | 2025-02-03 | - |  |
 | [Matcha: **Chat with the Environment: Interactive Multimodal Perception Using Large Language Models**](https://arxiv.org/abs/2303.08268) | IROS 2023 | 2023-03-14 | ![Star](https://img.shields.io/github/stars/xf-zhao/Matcha-agent?style=social&label=Star) [GitHub](https://github.com/xf-zhao/Matcha-agent) |  |
 | _Reward Reasoning_ |
+| [**ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions**](https://arxiv.org/abs/2611.38804) | arXiv | 2026-11-28 | [Project](https://progressflip.github.io/) |  |
 | [**Predictive Long-Horizon Progress Modeling with Action-Aware Quantification**](https://arxiv.org/abs/2610.32776) | arXiv | 2026-10-23 | - |  |
 | [**Dream2Reward: Transition-Alignment Reward Models from Positive Demonstrations for Robotic Manipulation**](https://arxiv.org/abs/2608.18787) | arXiv | 2026-08-19 | - |  |
 | [**Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation**](https://arxiv.org/abs/2608.15680) | arXiv | 2026-08-16 | - |  |
@@ -233,6 +237,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception**](https://arxiv.org/abs/2612.04919) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/HFTshoon/post-grasp-retrieval?style=social&label=Star) [GitHub](https://github.com/HFTshoon/post-grasp-retrieval) |  |
 | [**V2-STRep: VLM-Grounded Structured Task Representations for Reusable Robot Skills Acquired from Generated Videos**](https://arxiv.org/abs/2609.20582) | arXiv | 2026-09-17 | - |  |
 | [**ManiSkillFormer: Demonstration-Free Compositional Manipulation via Task-Conditioned Geometric Contracts**](https://arxiv.org/abs/2609.16331) | arXiv | 2026-09-14 | - |  |
 | [**GAIDE: Graph-based Attention Masking for Spatial- and Embodiment-aware Motion Planning**](https://arxiv.org/abs/2603.04463) | arXiv | 2026-03-03 | - |  |
@@ -310,6 +315,10 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**ViewDreamer: A Robot World Model beyond Fixed Camera Setups**](https://arxiv.org/abs/2611.26981) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/MatchLab-Imperial/ViewDreamer?style=social&label=Star) [GitHub](https://github.com/MatchLab-Imperial/ViewDreamer) |  |
+| [**Inertial Video World Models**](https://arxiv.org/abs/2611.22314) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/YuanGao-YG/InertialWorld?style=social&label=Star) [GitHub](https://github.com/YuanGao-YG/InertialWorld) |  |
+| [**DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects**](https://arxiv.org/abs/2611.22001) | arXiv | 2026-11-16 | ![Star](https://img.shields.io/github/stars/amazon-far/dreamfar?style=social&label=Star) [GitHub](https://github.com/amazon-far/dreamfar) |  |
+| [**AuroraWorld: Structured 4D World Modeling for Exo-to-Ego Video Generation in Robot Manipulation**](https://arxiv.org/abs/2611.00177) | arXiv | 2026-10-30 | ![Star](https://img.shields.io/github/stars/xueha0/AuroraWorld?style=social&label=Star) [GitHub](https://github.com/xueha0/AuroraWorld) |  |
 | [**Skeleton-Grounded Latent Action Model for Robot World Models**](https://arxiv.org/abs/2610.31474) | arXiv | 2026-10-22 | [Project](https://aopolin-lv.github.io/SkeLAM/) |  |
 | [**DepState-JEPA: Learning Depth-Grounded State Representation for Visual Perception and Manipulation**](https://arxiv.org/abs/2610.26855) | arXiv | 2026-10-21 | [Project](https://shawnleung-sii.github.io/depstate-jepa/) |  |
 | [**Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience**](https://arxiv.org/abs/2610.26855) | arXiv | 2026-10-19 | ![Star](https://img.shields.io/github/stars/Ropedia/ropedia-w0?style=social&label=Star) [GitHub](https://github.com/Ropedia/ropedia-w0) |  |
@@ -375,7 +384,7 @@
 | [**EmboAlign: Aligning Video Generation with Compositional Constraints for Zero-Shot Manipulation**](https://arxiv.org/abs/2603.05757) | arXiv | 2026-03-05 | - |  |
 | [**RealWonder: Real-Time Physical Action-Conditioned Video Generation**](https://arxiv.org/abs/2603.05449) | arXiv | 2026-03-05 | ![Star](https://img.shields.io/github/stars/liuwei283/RealWonder?style=social&label=Star) [GitHub](https://github.com/liuwei283/RealWonder) |  |
 | [**EmbodiedVAE: Disentangled Video VAE for Efficient and Controllable Embodied Manipulation**](https://arxiv.org/abs/2608.02990) | ECCV 2026 | 2026-08-04 | ![Star](https://img.shields.io/github/stars/Mutual-Luo/EmbodiedVAE?style=social&label=Star) [GitHub](https://github.com/Mutual-Luo/EmbodiedVAE) |  |
-| [**Plenoptic Video Generation**](https://arxiv.org/abs/2601.05239) | CVPR 2026 | 2026-01-08 | ![Star](https://img.shields.io/github/stars/nvidia-cosmos/cosmos-transfer2.5?style=social&label=Star) [GitHub](https://github.com/nvidia-cosmos/cosmos-transfer2.5/blob/main/docs/inference_plenoptic.md) |  |
+| [**DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos**](https://arxiv.org/abs/2602.06949) | arXiv | 2026-02-06 | ![Star](https://img.shields.io/github/stars/NVIDIA/DreamDojo?style=social&label=Star) [GitHub](https://github.com/NVIDIA/DreamDojo) |  |
 | [**ReWorld: Multi-Dimensional Reward Modeling for Embodied World Models**](https://arxiv.org/abs/2601.12428) | arXiv | 2026-01-18 | - |  |
 | [**Mitty: Diffusion-based Human-to-Robot Video Generation**](https://arxiv.org/abs/2512.17253) | arXiv | 2025-12-19 | ![Star](https://img.shields.io/github/stars/showlab/Mitty?style=social&label=Star) [GitHub](https://github.com/showlab/Mitty) |  |
 | [**Large Video Planner Enables Generalizable Robot Control**](https://arxiv.org/abs/2512.15840) | arXiv | 2025-12-17 | ![Star](https://img.shields.io/github/stars/buoyancy99/large-video-planner?style=social&label=Star) [GitHub](https://github.com/buoyancy99/large-video-planner) |  |
@@ -385,9 +394,10 @@
 | [**X-Humanoid: Robotize Human Videos to Generate Humanoid Videos at Scale**](https://arxiv.org/abs/2512.04537) | arXiv | 2025-12-04 | [Project](https://showlab.github.io/X-Humanoid/) |  |
 | [**World Simulation with Video Foundation Models for Physical AI**](https://arxiv.org/abs/2511.00062) | arXiv | 2025-11-28 | ![Star](https://img.shields.io/github/stars/nvidia-cosmos/cosmos-transfer2.5?style=social&label=Star) [GitHub](https://github.com/nvidia-cosmos/cosmos-transfer2.5) |  |
 | [**ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction**](https://arxiv.org/abs/2511.20937) | arXiv | 2025-11-26 | ![Star](https://img.shields.io/github/stars/mll-lab-nu/ENACT?style=social&label=Star) [GitHub](https://github.com/mll-lab-nu/ENACT) |  |
+| [**Scalable Policy Evaluation with Video World Models**](https://arxiv.org/abs/2511.11520) | arXiv | 2025-11-14 | - |  |
 | [**Emu3.5: Native Multimodal Models are World Learners**](https://arxiv.org/abs/2510.26583) | arXiv | 2025-10-30 | [Project](https://emu.world/pages/web/landingPage) |  |
 | [**Co-Evolving Latent Action World Models**](https://arxiv.org/abs/2510.26433) | ICML 2026 | 2025-10-30 | - |  |
-| [**Scalable Policy Evaluation with Video World Models**](https://arxiv.org/abs/2511.11520) | arXiv | 2025-11-14 | - |  |
+| [**Plenoptic Video Generation**](https://arxiv.org/abs/2601.05239) | CVPR 2026 | 2026-01-08 | ![Star](https://img.shields.io/github/stars/nvidia-cosmos/cosmos-transfer2.5?style=social&label=Star) [GitHub](https://github.com/nvidia-cosmos/cosmos-transfer2.5/blob/main/docs/inference_plenoptic.md) |  |
 | [**Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations**](https://arxiv.org/abs/2507.00990) | ICLR 2026 | 2025-07-01 | ![Star](https://img.shields.io/github/stars/shivanshpatel35/rigvid?style=social&label=Star) [GitHub](https://github.com/shivanshpatel35/rigvid) |  |
 | [**Geometry-aware 4D Video Generation for Robot Manipulation**](https://arxiv.org/abs/2507.01099) | ICLR 2026 | 2025-07-01 | ![Star](https://img.shields.io/github/stars/lzylucy/4dgen?style=social&label=Star) [GitHub](https://github.com/lzylucy/4dgen) |  |
 | [**SAMPO:Scale-wise Autoregression with Motion PrOmpt for Generative World Models**](https://arxiv.org/abs/2509.15536) | NeurIPS 2025 | 2025-09-19 | - |  |

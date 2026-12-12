@@ -196,6 +196,7 @@ For learning-based action modeling, we further organize existing methods into th
 | [**Humanoid Locomotion and Manipulation: Current Progress and Challenges in Control, Planning, and Learning**](https://arxiv.org/abs/2501.02116) | TMECH 2026 | 2025-01-03 | - | Humanoid Manipulation |
 | [**Teleoperation of Humanoid Robots: A Survey**](https://arxiv.org/abs/2301.04317) | T-RO 2023 | 2023-01-11 | [Project](https://humanoid-teleoperation.github.io/) | Humanoid |
 | _Others_ |
+| [**From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence**](https://arxiv.org/abs/2611.13610) | arXiv | 2026-11-10 | [Project](https://mikewu597.github.io/Ego2Robot_Learning/) | Ego Data |
 | [**Towards Agentic Robots: Model, Data, Environment, and Harness**](https://arxiv.org/abs/2610.20442) | arXiv | 2026-10-14 | ![Star](https://img.shields.io/github/stars/chonghanqin/Awesome-Agentic-Robots?style=social&label=Star) [GitHub](https://github.com/chonghanqin/Awesome-Agentic-Robots) | Agent |
 | [**No Free Checker: A Survey of Verifiers for Robot Policies**](https://arxiv.org/abs/2609.09250) | arXiv | 2026-09-08 | ![Star](https://img.shields.io/github/stars/ZJUSCL/Awesome-Robot-Verifier?style=social&label=Star) [GitHub](https://github.com/ZJUSCL/Awesome-Robot-Verifier) | Robustness |
 | [**Progress Reward Modeling for Robotic Learning: A Comprehensive Survey**](https://arxiv.org/abs/2607.21655) | arXiv | 2026-07-22 | ![Star](https://img.shields.io/github/stars/sterzhang/Awesome-Progress-Models?style=social&label=Star) [GitHub](https://github.com/sterzhang/Awesome-Progress-Models) | Data |
@@ -275,11 +276,13 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**What to Follow in In-Context Imitation Learning**](https://arxiv.org/abs/2612.16879) | arXiv | 2026-12-10 | ![Star](https://img.shields.io/github/stars/xianjiedai/OPTIC?style=social&label=Star) [GitHub](https://github.com/xianjiedai/OPTIC) | |
+| [**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**](https://arxiv.org/abs/2611.16374) | arXiv | 2026-11-12 | ![Star](https://img.shields.io/github/stars/HeegerGao/ManiLadder-Benchmark?style=social&label=Star) [GitHub](https://github.com/HeegerGao/ManiLadder-Benchmark) | |
 | [**SO-101 Bench: Accessible Spatial Manipulation**](https://arxiv.org/abs/2610.36420) | arXiv | 2026-10-27 | ![Star](https://img.shields.io/github/stars/5hadytru/so101_bench?style=social&label=Star) [GitHub](https://github.com/5hadytru/so101_bench) | |
 | [**IMBench: A Benchmark for Intuitive Robotic Manipulation**](https://arxiv.org/abs/2607.15641) | RSSW 2026 | 2026-07-17 | [Project](https://imbench.org/) | |
 | [**Toward Visually Realistic Simulation: A Benchmark for Evaluating Robot Manipulation in Simulation**](https://arxiv.org/abs/2605.06311) | arXiv | 2026-05-07 | - | |
 | [WorldComposer: **From Seeing to Simulating: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation**](https://arxiv.org/abs/2604.15805) | arXiv | 2026-04-17 | ![Star](https://img.shields.io/github/stars/jaber628/WorldComposer?style=social&label=Star) [GitHub](https://github.com/jaber628/WorldComposer) | |
-| [**RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies**](https://arxiv.org/abs/2604.09860) | RSS 2026 | 2026-04-10 | - | |
+| [**RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies**](https://arxiv.org/abs/2604.09860) | RSS 2026 | 2026-04-10 | ![Star](https://img.shields.io/github/stars/NVLabs/RoboLab?style=social&label=Star) [GitHub](https://github.com/NVLabs/RoboLab) | |
 | [**REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation**](https://arxiv.org/abs/2512.19562) | RA-L 2026 | 2025-12-22 | ![Star](https://img.shields.io/github/stars/martin-sedlacek/REALM?style=social&label=Star) [GitHub](https://github.com/martin-sedlacek/REALM) | |
 | [**RobotArena: Scalable Robot Benchmarking via Real-to-Sim Translation**](https://arxiv.org/abs/2510.23571) | ICLR 2026 | 2025-10-27 | [Project](https://robotarenainf.github.io/) | |
 | [**GSWorld: Closed-Loop Photo-Realistic Simulation Suite for Robotic Manipulation**](https://arxiv.org/abs/2510.20813) | ICRA 2026 | 2025-10-23 | ![Star](https://img.shields.io/github/stars/luccachiang/GSWorld?style=social&label=Star) [GitHub](https://github.com/luccachiang/GSWorld) | |
@@ -311,8 +314,9 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures**](https://arxiv.org/abs/2612.05836) | arXiv | 2026-12-03 | [Project](https://sage-physicalai.github.io/Wet-OP-Bench-doc/) |  |
 | [**Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models**](https://arxiv.org/abs/2610.06184) | arXiv | 2026-10-05 | ![Star](https://img.shields.io/github/stars/zhangzaibin/future-robots?style=social&label=Star) [GitHub](https://github.com/zhangzaibin/future-robots) |  |
-| [**X2Real: An EXtensive Simulation Benchmark for Real-World Generalist Policies**](https://arxiv.org/abs/2609.27449) | arXiv | 2026-09-23 | ![Star](https://img.shields.io/github/stars/X-Square-Robot/x2real?style=social&label=Star) [GitHub](https://github.com/X-Square-Robot/x2real) |  |
+| [**X2Real: An EXtensive Simulation Benchmark for Real-World Generalist Policies**](https://arxiv.org/abs/2609.27449) | arXiv | 2026-09-23 | ![Star](https://img.shields.io/github/stars/X-Square-Robot/x2real?style=social&label=Star) [GitHub](httEmbodied QA and Affordance Datasetsps://github.com/X-Square-Robot/x2real) |  |
 | [**RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies**](https://arxiv.org/abs/2607.04434) | arXiv | 2026-07-05 | ![Star](https://img.shields.io/github/stars/RoboDojo-Benchmark/RoboDojo?style=social&label=Star) [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo) |  |
 | [**Scalable Behavior Cloning with Open Data, Training, and Evaluation**](https://arxiv.org/abs/2606.27375) | arXiv | 2026-06-25 | ![Star](https://img.shields.io/github/stars/amazon-far/abc?style=social&label=Star) [GitHub](https://github.com/amazon-far/abc) |  |
 | [**DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World**](https://arxiv.org/abs/2606.11901) | arXiv | 2026-06-10 | ![Star](https://img.shields.io/github/stars/RobotControlStack/duobench?style=social&label=Star) [GitHub](https://github.com/RobotControlStack/duobench) |  |
@@ -350,6 +354,12 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models**](https://arxiv.org/abs/2612.11964) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/UARK-AICV/PhysQuant?style=social&label=Star) [GitHub](https://github.com/UARK-AICV/PhysQuant) | |
+| [**Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies**](https://arxiv.org/abs/2611.33010) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/iPPLab/robodojo-mirror?style=social&label=Star) [GitHub](https://github.com/iPPLab/robodojo-mirror) | |
+| [**SWEEP-Bench: Do Embodied Policies Act on the Speed They See?**](https://arxiv.org/abs/2611.30637) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/Damin3927/SWEEP-Bench?style=social&label=Star) [GitHub](https://github.com/Damin3927/SWEEP-Bench) | |
+| [**RoboDyna: A Benchmark for Evaluating Robotic Manipulation under Physically Grounded Dynamics**](https://arxiv.org/abs/2611.26969) | NeurIPSW 2026 | 2026-11-20 | ![Star](https://img.shields.io/github/stars/renshaojie233/LIBERO-Dynamic?style=social&label=Star) [GitHub](https://github.com/robodyna/robodyna) | |
+| [**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**](https://arxiv.org/abs/2611.26565) | arXiv | 2026-11-19 | ![Star](https://img.shields.io/github/stars/voanhhao3830/PhyDEX?style=social&label=Star) [GitHub](https://github.com/voanhhao3830/PhyDEX) | |
+| [**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**](https://arxiv.org/abs/2611.26444) | arXiv | 2026-11-19 | - | |
 | [**LIBERO-Dynamic: Benchmarking Robotic Manipulation in Dynamic Environments**](https://arxiv.org/abs/2610.24579) | arXiv | 2026-10-17 | ![Star](https://img.shields.io/github/stars/renshaojie233/LIBERO-Dynamic?style=social&label=Star) [GitHub](https://github.com/renshaojie233/LIBERO-Dynamic) | |
 | [**LIBERO-Pro2.0: A Benchmark for Evaluating the Robustness of Embodied Foundation Models**](https://arxiv.org/abs/2610.24587) | arXiv | 2026-10-17 | ![Star](https://img.shields.io/github/stars/LIBERO-Pro-Team/LIBERO-Pro2.0?style=social&label=Star) [GitHub](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0) | |
 | [**LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation**](https://arxiv.org/abs/2610.22372) | arXiv | 2026-10-15 | ![Star](https://img.shields.io/github/stars/tasl-lab/LIBERO-PeRM?style=social&label=Star) [GitHub](https://github.com/tasl-lab/LIBERO-PeRM) | |
@@ -363,6 +373,7 @@ For learning-based action modeling, we further organize existing methods into th
 | [**ActiveArena: Benchmarking and Understanding Active Perception in Robotic Manipulation**](https://arxiv.org/abs/2609.24124) | arXiv | 2026-09-21 | ![Star](https://img.shields.io/github/stars/leeibo/ActiveArena?style=social&label=Star) [GitHub](https://github.com/leeibo/ActiveArena) | |
 | [**InstructMove: A Text-Indispensable Benchmark for Instruction-Following Manipulation**](https://arxiv.org/abs/2608.22990) | arXiv | 2026-08-24 | ![Star](https://img.shields.io/github/stars/HorizonRobotics/RoboOrchardSim?style=social&label=Star) [GitHub](https://github.com/HorizonRobotics/RoboOrchardSim) | |
 | [**LIBERO-Occ: Evaluating and Improving Vision-Language-Action Models under Scene-Induced Occlusion via Viewpoint Imagination**](https://arxiv.org/abs/2606.10862) | arXiv | 2026-06-09 | ![Star](https://img.shields.io/github/stars/litsh/Libero-Occ?style=social&label=Star) [GitHub](https://github.com/litsh/Libero-Occ) | |
+| [**MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics**](https://arxiv.org/abs/2611.05567) | CoRL 2026 | 2026-11-03 | ![Star](https://img.shields.io/github/stars/pairlab/mesa-env?style=social&label=Star) [GitHub](https://github.com/pairlab/mesa-env) | |
 | [**Colosseum V2: Benchmarking Generalization for Vision Language Action Models**](https://arxiv.org/abs/2605.27759) | RA-L 2026 | 2026-05-26 | - | |
 | [**LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models**](https://arxiv.org/abs/2603.28301) | EMNLP 2026 | 2026-03-30 | ![Star](https://img.shields.io/github/stars/cau-hai-lab/LIBERO-Para?style=social&label=Star) [GitHub](https://github.com/cau-hai-lab/LIBERO-Para) | |
 | [**LIBERO-X: Robustness Litmus for Vision-Language-Action Models**](https://arxiv.org/abs/2602.06556) | RSS 2026 | 2026-02-06 | ![Star](https://img.shields.io/github/stars/zackhxn/LIBERO-X?style=social&label=Star) [GitHub](https://github.com/zackhxn/LIBERO-X) | |
@@ -382,6 +393,9 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**PhysicalHarm: Safety Testing of Foundation Models for Robotics**](https://arxiv.org/abs/2612.10080) | arXiv | 2026-12-06 | [Project](https://physicalharm.pages.dev/) |
+| [**When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models**](https://arxiv.org/abs/2612.01192) | arXiv | 2026-12-01 | - |
+| [**FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers**](https://arxiv.org/abs/2611.33769) | arXiv | 2026-11-25 | ![Star](https://img.shields.io/github/stars/yujieyan81/failpoint-x?style=social&label=Star) [GitHub](https://github.com/yujieyan81/failpoint-x) |
 | [**LEASH: Stay Safe in Agentic Robotics**](https://arxiv.org/abs/2611.14115) | arXiv | 2026-11-10 | ![Star](https://img.shields.io/github/stars/zhuqinfeng1999/LEASH?style=social&label=Star) [GitHub](https://github.com/zhuqinfeng1999/LEASH) |
 | [**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**](https://arxiv.org/abs/2610.02802) | arXiv | 2026-10-02 | - |
 | [**ConflictVLA-Bench: Benchmarking Behavioral Responses of Vision-Language-Action Models to Premise Conflicts**](https://arxiv.org/abs/2609.31792) | arXiv | 2026-09-25 | - |
@@ -418,6 +432,7 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**WorldLeague: Benchmarking Physical Agency**](https://arxiv.org/abs/2611.30989) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/xyangzhou/WorldLeague?style=social&label=Star) [GitHub](https://github.com/xyangzhou/WorldLeague) | |
 | [**RobotAgentBench: Towards Open-world Robot Autonomy**](https://arxiv.org/abs/2610.34649) | arXiv | 2026-10-26 | ![Star](https://img.shields.io/github/stars/AetherLabsAI/RobotAgentBench?style=social&label=Star) [GitHub](https://github.com/AetherLabsAI/RobotAgentBench) | |
 | [**LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation**](https://arxiv.org/abs/2609.39507) | arXiv | 2026-09-30 | ![Star](https://img.shields.io/github/stars/dzj441/Libero-Agent?style=social&label=Star) [GitHub](https://github.com/dzj441/Libero-Agent) | |
 | [**AgenticLab: A Real-World Robot Agent Platform that Can See, Think, and Act**](https://arxiv.org/abs/2602.01662) | arXiv | 2026-02-02 | - | |
@@ -432,9 +447,10 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation**](https://arxiv.org/abs/2611.00455) | arXiv | 2026-10-30 | ![Star](https://img.shields.io/github/stars/Tacmind-Bench/TacMind?style=social&label=Star) [GitHub](https://github.com/Tacmind-Bench/TacMind) | |
 | [**ForceBench: Benchmarking Force Integration for Robotic Manipulation**](https://arxiv.org/abs/2610.19604) | arXiv | 2026-10-14 | [Project](https://forcebench-platform.github.io/) | |
 | [**OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework**](https://arxiv.org/abs/2610.10384) | arXiv | 2026-10-07 | ![Star](https://img.shields.io/github/stars/FVL-Repo/OpenViTac?style=social&label=Star) [GitHub](https://github.com/FVL-Repo/OpenViTac) | |
-| [**UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking**](https://arxiv.org/abs/2602.10093) | arXiv | 2026-02-10 | ![Star](https://img.shields.io/github/stars/univtac/UniVTAC?style=social&label=Star) [GitHub](https://github.com/univtac/UniVTAC) | |
+| [**UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking**](https://arxiv.org/abs/2602.10093) | CoRL 2026 | 2026-02-10 | ![Star](https://img.shields.io/github/stars/univtac/UniVTAC?style=social&label=Star) [GitHub](https://github.com/univtac/UniVTAC) | |
 | [**ManiFeel: Benchmarking and Understanding Visuotactile Manipulation Policy Learning**](https://arxiv.org/abs/2505.18472) | arXiv | 2025-05-24 | [Project](https://zhengtongxu.github.io/manifeel-website/) | |
 | [**TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Manipulation**](https://arxiv.org/abs/2505.16289) | ACM MMW 2025 | 2025-05-22 | - | |
 | [**TacSL: A Library for Visuotactile Sensor Simulation and Learning**](https://arxiv.org/abs/2408.06506) | T-RO 2025 | 2024-08-12 | ![Star](https://img.shields.io/github/stars/isaac-sim/IsaacGymEnvs?style=social&label=Star) [GitHub](https://github.com/isaac-sim/IsaacGymEnvs/blob/tacsl/isaacgymenvs/tacsl_sensors/install/tacsl_setup.md) | |
@@ -461,6 +477,7 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding**](https://arxiv.org/abs/2611.01190) | arXiv | 2026-11-31 | [Project](https://clothdojo.github.io/) |
 | [**DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation**](https://arxiv.org/abs/2609.18620) | arXiv | 2026-09-16 | [Project](https://can-lee.github.io/deformsmith-web/) |
 | [**FolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects**](https://arxiv.org/abs/2609.10243) | arXiv | 2026-08-14 | [Project](https://ai.midea.com/#/fold-challenge) |
 | [**SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects**](https://arxiv.org/abs/2607.04234) | ECCVW 2026 | 2026-07-05 | ![Star](https://img.shields.io/github/stars/TuojingAI/SoftVTBench?style=social&label=Star) [GitHub](https://github.com/TuojingAI/SoftVTBench) |
@@ -481,6 +498,7 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action**](https://arxiv.org/abs/2611.33137) | arXiv | 2026-11-24 | [Project](https://liu115.github.io/physicl-scenes/) | |
 | [**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**](https://arxiv.org/abs/2602.05233) | ECCV 2026 | 2026-02-05 | [Project](https://dexhand.github.io/MobileManiBench_Website/) | |
 | [**RoboBenchMart: Benchmarking Robots in Retail Environment**](https://arxiv.org/abs/2511.10276) | arXiv | 2025-11-13 | ![Star](https://img.shields.io/github/stars/emb-ai/RoboBenchMart?style=social&label=Star) [GitHub](https://github.com/emb-ai/RoboBenchMart) | |
 | [**RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots**](https://arxiv.org/abs/2603.04356) | ICLR 2026 | 2026-03-04 | - |
@@ -507,7 +525,11 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
-| [**LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation**](https://arxiv.org/abs/2610.30876) | arXiv | 2026-10-22 | [Project](https://locomanilab.github.io/) | |
+| [**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**](https://arxiv.org/abs/2612.11989) | arXiv | 2026-12-07 | [Project](https://humanoiddojo.github.io/) | |
+| [**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**](https://arxiv.org/abs/2612.11498) | arXiv | 2026-12-07 | [Project](https://humanoidworld.github.io/) | |
+| [**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**](https://arxiv.org/abs/2612.01678) | arXiv | 2026-12-01 | [Project](https://zhutengjie.github.io/LocoMan_page/) | |
+| [**HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation**](https://arxiv.org/abs/2611.41337) | arXiv | 2026-11-30 | ![Star](https://img.shields.io/github/stars/Symbiosis-Robotics/HUMANO?style=social&label=Star) [GitHub](https://github.com/Symbiosis-Robotics/HUMANO) | |
+| [**LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation**](https://arxiv.org/abs/2610.30876) | arXiv | 2026-10-22 | ![Star](https://img.shields.io/github/stars/Gamma-Robot/LocoManiLab?style=social&label=Star) [GitHub](https://github.com/Gamma-Robot/LocoManiLab) | |
 | [**BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulationg**](https://arxiv.org/abs/2610.07594) | arXiv | 2026-10-06 | ![Star](https://img.shields.io/github/stars/swirl-uk/BiGym2?style=social&label=Star) [GitHub](https://github.com/swirl-uk/BiGym2) | |
 | [**HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning**](https://arxiv.org/abs/2606.17833) | arXiv | 2026-06-16 | ![Star](https://img.shields.io/github/stars/William-wAng618/HumanoidArena?style=social&label=Star) [GitHub](https://github.com/William-wAng618/HumanoidArena) | |
 | [**OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation**](https://arxiv.org/abs/2606.08548) | arXiv | 2026-06-07 | ![Star](https://img.shields.io/github/stars/TeleHuman/OASIS?style=social&label=Star) [GitHub](https://github.com/TeleHuman/OASIS) | |
@@ -546,6 +568,10 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**](https://arxiv.org/abs/2612.14607) | arXiv | 2026-12-09 | ![Star](https://img.shields.io/github/stars/SHAILAB-IPEC/SpatialRT?style=social&label=Star) [GitHub](https://github.com/SHAILAB-IPEC/SpatialRT) |
+| [**SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows**](https://arxiv.org/abs/2612.01851) | arXiv | 2026-12-01 | - |
+| [**RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation**](https://arxiv.org/abs/2611.37700) | arXiv | 2026-11-27 | [Project](https://github.com/Roboparty/RoboHome) |
+| [**RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning**](https://arxiv.org/abs/2611.20185) | CoRL 2026 | 2026-11-15 | ![Star](https://img.shields.io/github/stars/Roboparty/RoboHome?style=social&label=Star) [GitHub](https://openrobokit.com/robokit/) |
 | [**Alloy: A Multi-Material Physics Engine for Robot Learning**](https://arxiv.org/abs/2611.16312) | arXiv | 2026-11-12 | ![Star](https://img.shields.io/github/stars/argonrobotics-ai/alloy?style=social&label=Star) [GitHub](https://github.com/argonrobotics-ai/alloy) |
 | [**RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks**](https://arxiv.org/abs/2610.18835) | arXiv | 2026-10-13 | ![Star](https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=social&label=Star) [GitHub](https://github.com/robosimstudio/robosimstudio) |
 | [**ZETA: A Controlled Study of Zero-Shot Cross-Embodiment VLA Transfer for Tabletop Manipulation**](https://arxiv.org/abs/2609.02546) | CoRL 2026 | 2026-09-02 | ![Star](https://img.shields.io/github/stars/MiYanDoris/ZETA?style=social&label=Star) [GitHub](https://github.com/MiYanDoris/ZETA) |
@@ -576,10 +602,11 @@ For learning-based action modeling, we further organize existing methods into th
 | [**RoboChemGym: A Protocol-Driven Generative Simulation Framework for Long-Horizon Chemical Manipulation**](https://arxiv.org/abs/2610.02708) | arXiv | 2026-10-02 | - | |
 | [**LIBERO-Industry: Benchmarking Robotic Manipulation under Industrial Process Constraints**](https://arxiv.org/abs/2610.16782) | arXiv | 2026-10-12 | ![Star](https://img.shields.io/github/stars/IAIE-PhysicalAI/LIBERO-Industry?style=social&label=Star) [GitHub](https://github.com/IAIE-PhysicalAI/LIBERO-Industry) | |
 | [**A Physics-Consistent Benchmark for Contact-Rich Human-Robot Interaction in Assistive Care**](https://arxiv.org/abs/2609.02402) | arXiv | 2026-09-02 | - | |
-| [**SurgVLA-Bench: Towards Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics**](https://arxiv.org/abs/2606.29247) | MICCAI 2026 | 2026-06-28 | ![Star](https://img.shields.io/github/stars/VCL-HNU/SurgVLA?style=social&label=Star) [GitHub](https://github.com/VCL-HNU/SurgVLA) | |
 | [**OrchardBench: A Physically-Grounded, GPU-Parallel Apple-Orchard Simulation Benchmark for Agricultural Robotics**](https://arxiv.org/abs/2607.06337) | arXiv | 2026-07-07 | ![Star](https://img.shields.io/github/stars/humphreymunn/orchardbench?style=social&label=Star) [GitHub](https://github.com/humphreymunn/orchardbench) | |
+| [**HARP-Bench: Benchmarking Robot Manipulation Around Active Humans**](https://arxiv.org/abs/2611.11123) | CoRL 2026 | 2026-11-08 | ![Star](https://img.shields.io/github/stars/IAIE-PhysicalAI/LIBERO-Industry?style=social&label=Star) [GitHub](https://github.com/UMass-Embodied-AGI/harp) | |
 | [**ManiTwin: Scaling Data-Generation-Ready Digital Object Dataset to 100K**](https://arxiv.org/abs/2603.16866) | arXiv | 2026-03-17 | [Project](https://manitwin.github.io/) | |
 | [**BrickSim: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies**](https://arxiv.org/abs/2603.16853) | arXiv | 2026-03-17 | ![Star](https://img.shields.io/github/stars/intelligent-control-lab/BrickSim?style=social&label=Star) [GitHub](https://github.com/intelligent-control-lab/BrickSim) | |
+| [**SurgVLA-Bench: Towards Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics**](https://arxiv.org/abs/2606.29247) | MICCAI 2026 | 2026-06-28 | ![Star](https://img.shields.io/github/stars/VCL-HNU/SurgVLA?style=social&label=Star) [GitHub](https://github.com/VCL-HNU/SurgVLA) | |
 | [**KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning**](https://arxiv.org/abs/2604.25788) | RSS 2026 | 2026-04-28 | ![Star](https://img.shields.io/github/stars/Princeton-Robot-Planning-and-Learning/kindergarden?style=social&label=Star) [GitHub](https://github.com/Princeton-Robot-Planning-and-Learning/kindergarden) | |
 | [**TabletopGen: Instance-Level Interactive 3D Tabletop Scene Generation from Text or Single Image**](https://arxiv.org/abs/2512.01204) | ECCV 2026 | 2025-12-01 | ![Star](https://img.shields.io/github/stars/D-Robotics-AI-Lab/TabletopGen?style=social&label=Star) [GitHub](https://github.com/D-Robotics-AI-Lab/TabletopGen) | |
 | [**MarketGen: A Scalable Simulation Platform with Auto-Generated Embodied Supermarket Environments**](https://arxiv.org/abs/2511.21161) | arXiv | 2025-11-26 | [Project](https://xuhu0529.github.io/MarketGen/) | |
@@ -595,8 +622,10 @@ For learning-based action modeling, we further organize existing methods into th
 
 <!-- ------- 2.5 - Trajectory Datasets ------- -->
 ### Trajectory Datasets
-|  Title  |   Venue  |   Date   |   Code   | 
+|  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution**](https://arxiv.org/abs/2612.05133) | arXiv | 2026-12-03 | - | |
+| [**AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training**](https://arxiv.org/abs/2611.40310) | arXiv | 2026-11-30 | [Project](https://research.airoa.io/publications/moma/) | |
 | [**TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation**](https://arxiv.org/abs/2610.20320) | arXiv | 2026-10-14 | ![Star](https://img.shields.io/github/stars/daimon-robotics/TacClaw-Infinity?style=social&label=Star) [GitHub](https://github.com/daimon-robotics/TacClaw-Infinity) | |
 | [**FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation**](https://arxiv.org/abs/2609.36416) | arXiv | 2026-09-29 | ![Star](https://img.shields.io/github/stars/huggingface/lerobot?style=social&label=Star) [GitHub](https://github.com/huggingface/lerobot) | |
 | [**REBOOT: From Failure to Recovery - A Dataset and Benchmark for Precision Assembly**](https://arxiv.org/abs/2609.22591) | arXiv | 2026-09-18 | ![Star](https://img.shields.io/github/stars/anon-robo-account/REBOOT?style=social&label=Star) [GitHub](https://github.com/anon-robo-account/REBOOT) | |
@@ -639,6 +668,10 @@ For learning-based action modeling, we further organize existing methods into th
 ### Embodied QA and Affordance Datasets
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models**](https://arxiv.org/abs/2612.09378) | arXiv | 2026-12-06 | [Project](https://robo3dsg.github.io/) | |
+| [**GeoMind: A Benchmark for Spatial Understanding in Robotic Manipulation**](https://arxiv.org/abs/2611.12175) | arXiv | 2026-11-09 | ![Star](https://img.shields.io/github/stars/Notfound-JH/GEOMIND-benchmark?style=social&label=Star) [GitHub](https://github.com/Notfound-JH/GEOMIND-benchmark) | |
+| [**ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset**](https://arxiv.org/abs/2611.11085) | arXiv | 2026-11-08 | [Project](https://nus-lins-lab.github.io/ObjectWorld/) | |
+| [**EgoContact: Evaluating Physical Intelligence with Egocentric Video**](https://arxiv.org/abs/2610.39167) | arXiv | 2026-10-29 | [Project](https://egocontact.github.io/) | |
 | [**RoboIRGBench: Benchmarking Implicit Referential Grounding in Vision-Language-Action Models**](https://arxiv.org/abs/2609.34384) | arXiv | 2026-09-28 | [Project](https://aernar.github.io/RoboIRGBench/) | |
 | [**WatchAct: A Benchmark for Behavior-Grounded Robot Manipulation**](https://arxiv.org/abs/2606.26443) | arXiv | 2026-06-24 | ![Star](https://img.shields.io/github/stars/Baiqi-Li/WatchAct?style=social&label=Star) [GitHub](https://github.com/Baiqi-Li/WatchAct) | |
 | [**RoboProcessBench: Benchmarking Process-Aware Understanding in Vision-Language Robotic Manipulation**](https://arxiv.org/abs/2606.13040) | arXiv | 2026-06-11 | [Project](https://processbench-2026.github.io/RoboProcessBench-Web/) | |
@@ -684,6 +717,7 @@ For learning-based action modeling, we further organize existing methods into th
 | [**KineBench: Benchmarking Embodied World Models via IDM-Free Kinematic Groundings**](https://arxiv.org/abs/2607.19876) | ECCV 2026 | 2026-07-22 | ![Star](https://img.shields.io/github/stars/minecraft-zzz/KineBench?style=social&label=Star) [GitHub](https://github.com/minecraft-zzz/KineBench) | |
 | [**Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test**](https://arxiv.org/abs/2601.04137) | arXiv | 2026-01-07 | - | |  
 | _Datasets_ |
+| [**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**](https://arxiv.org/abs/2611.10994) | arXiv | 2026-11-07 | [Project](https://bitrobot-foundation.github.io/robomocap/) | |
 | [**TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning**](https://arxiv.org/abs/2610.10288) | arXiv | 2026-10-07 | ![Star](https://img.shields.io/github/stars/phai-lab/touchscale?style=social&label=Star) [GitHub](https://github.com/phai-lab/touchscale) | |
 | [**TouchSight: Bare-Handed Tactile Prediction from Egocentric Video via Generative Visual Augmentation**](https://arxiv.org/abs/2609.20414) | arXiv | 2026-09-17 | - | |
 | [**ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine**](https://arxiv.org/abs/2607.28625) | arXiv | 2026-07-30 | [Project](https://ace-data-engine.github.io/ACE-Data-0/) | |

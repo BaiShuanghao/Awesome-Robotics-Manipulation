@@ -3,7 +3,7 @@
 - Bottlenecks
     - [Data Collection and Utilization](#data-collection-and-utilization)
         - [Data Collection](#data-collection)
-            - [Data Collection strategy](#data-collection-strategy)
+            - [Data Collection strategies](#data-collection-strategies)
             - [Human Teleoperation](#human-teleoperation)
             - [Human-in-the-Loop Enhancement](#human-in-the-loop-enhancement)
             - [Automatic Generation](#automatic-generation)
@@ -50,6 +50,7 @@
 ### Data Collection Strategies
 | Title | Venue | Date | Code |
 |:------|:-----:|:----:|:----:|
+| [**UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning**](https://arxiv.org/abs/2612.05265) | arXiv | 2026-12-03 | [Project](https://yfang777.github.io/UniKey/) |
 | [**DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning**](https://arxiv.org/abs/2610.32093) | arXiv | 2026-10-23 | [Project](https://github.com/DAVIAN-Robotics/DiscoDemo) |
 | [**Red-Teaming of Vision-Language-Action Models via Quality Diversity Environment Generation**](https://arxiv.org/abs/2610.14415) | arXiv | 2026-10-10 | ![Star](https://img.shields.io/github/stars/DAVIAN-Robotics/DiscoDemo?style=social&label=Star) [GitHub](https://qd-env.github.io/qdeg/) |
 | [**Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning**](https://arxiv.org/abs/2610.05882) | arXiv | 2026-10-05 | ![Star](https://img.shields.io/github/stars/ankile/mulligan?style=social&label=Star) [GitHub](https://github.com/ankile/mulligan) |
@@ -57,6 +58,7 @@
 | [**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**](https://arxiv.org/abs/2609.18650) | arXiv | 2026-09-16 | - |
 | [**DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning**](https://arxiv.org/abs/2609.08123) | arXiv | 2026-09-08 | - |
 | [**EgoGuide: Egocentric Guidance for Efficient Robot-Free Demonstration Collection and Learning**](https://arxiv.org/abs/2606.14665) | arXiv | 2026-06-12 | [Project](https://silicx.github.io/EgoGuide/) |
+| [**GUILD: Guided Iterative Data Collection for Imitation Learning**](https://arxiv.org/abs/2611.05368) | CoRL 2026 | 2026-11-03 | [Project](https://robin-lab.cs.utexas.edu/guild2026/) |
 | [**Towards Generalizable Robotic Data Flywheel: High-Dimensional Factorization and Composition**](https://arxiv.org/abs/2603.25583) | arXiv | 2026-03-26 | [Project](https://f-acil.github.io/) |
 | [**Efficient and Reliable Teleoperation through Real-to-Sim-to-Real Shared Autonomy**](https://arxiv.org/abs/2603.17016) | arXiv | 2026-03-17 | ![Star](https://img.shields.io/github/stars/shuosha/Residual_Copilot?style=social&label=Star) [GitHub](https://github.com/shuosha/Residual_Copilot) |
 | [**Bootstrapping Imitation Learning for Long-horizon Manipulation via Hierarchical Data Collection Space**](https://arxiv.org/abs/2505.17389) | arXiv | 2025-05-23 | [Project](https://hd-space-robotics.github.io/) |
@@ -73,7 +75,8 @@
 | [**RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation**](https://arxiv.org/abs/2607.06558) | arXiv | 2026-07-07 | ![Star](https://img.shields.io/github/stars/alibaba-damo-academy/RynnWorld-Teleop?style=social&label=Star) [GitHub](https://github.com/alibaba-damo-academy/RynnWorld-Teleop) |  |
 | [**Lucid-XR: An Extended-Reality Data Engine for Robotic Manipulation**](https://arxiv.org/abs/2605.00244) | CoRL 2025 | 2026-05-30 | [Project](https://lucidxr.github.io/) |  |
 | _UMI_ |
-| [**Towards Accurate End-Effector Localization for UMI-Style Robotic Manipulation Teachingon**](https://arxiv.org/abs/2610.09857) | arXiv | 2026-10-07 | [Project](https://mild-web.github.io/) |  |
+| [**Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations**](https://arxiv.org/abs/2611.03647) | arXiv | 2026-11-02 | [Project](https://pixel-robot.com/pixel-umi/) |  |
+| [**Towards Accurate End-Effector Localization for UMI-Style Robotic Manipulation Teaching**](https://arxiv.org/abs/2610.09857) | arXiv | 2026-10-07 | [Project](https://mild-web.github.io/) |  |
 | [**PolyUMI: Accessible Visual-Tactile-Audio Data Collection for Object Inference and Manipulation**](https://arxiv.org/abs/2609.29760) | arXiv | 2026-09-24 | ![Star](https://img.shields.io/github/stars/PolyUMI-VisTA/PolyUMI-system?style=social&label=Star) [GitHub](https://github.com/PolyUMI-VisTA/PolyUMI-system) |  |
 | [**WT-UMI: Tactile-based Whole-Body Manipulation via Force-Supervised Contact-Aware Planning**](https://arxiv.org/abs/2606.13232) | arXiv | 2026-06-11 | [Project](https://wt-umi.github.io/WTUMI/) |  |
 | [**UMI-Bench 1.0: An Open and Reproducible Real-World Benchmark for Tabletop Robotic Manipulation with UMI Data**](https://arxiv.org/abs/2606.10382) | arXiv | 2026-06-09 | [Project](https://umibenchmark.github.io/) |  |
@@ -86,6 +89,8 @@
 | [**ActiveUMI: Robotic Manipulation with Active Perception from Robot-Free Human Demonstrations**](https://arxiv.org/abs/2510.01607) | ICRA 2026 | 2025-10-02 | [Project](https://activeumi.github.io/) |  |
 | [**Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots**](https://arxiv.org/abs/2402.10329) | RSS 2024 | 2024-02-15 | ![Star](https://img.shields.io/github/stars/real-stanford/universal_manipulation_interface?style=social&label=Star) [GitHub](https://github.com/real-stanford/universal_manipulation_interface) | |
 | _Kinematically Matched Master Arm / Exoskeletons_ |
+| [**WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning**](https://arxiv.org/abs/2612.03667) | arXiv | 2026-12-02 | ![Star](https://img.shields.io/github/stars/cam-cambridge/warm_t_ros2?style=social&label=Star) [GitHub](https://github.com/cam-cambridge/warm_t_ros2) |  |
+| [**Flash ALOHA: Learning Fast and Precise Manipulation**](https://arxiv.org/abs/2611.21919) | arXiv | 2026-11-16 | ![Star](https://img.shields.io/github/stars/JohnYao93/flash-aloha?style=social&label=Star) [GitHub](https://github.com/JohnYao93/flash-aloha) |  |
 | [**LocoPilot: Single-Operator Bilateral Teleoperation for Loco-Manipulation Policy Learning**](https://arxiv.org/abs/2610.27998) | arXiv | 2026-10-20 | ![Star](https://img.shields.io/github/stars/iit-DLSLab/LocoPilot?style=social&label=Star) [GitHub](https://github.com/iit-DLSLab/LocoPilot) |  |
 | [**MEVION: Low-Cost Open-Source Data Collection System for Powerful and High-Speed Dual-Arm Manipulation**](https://arxiv.org/abs/2607.17970) | RA-P 2026 | 2026-07-20 | ![Star](https://img.shields.io/github/stars/haraduka/mevion?style=social&label=Star) [GitHub](https://github.com/haraduka/mevion) |  |
 | [**AssistDLO: Assistive Teleoperation for Deformable Linear Object Manipulation**](https://arxiv.org/abs/2605.06323) | arXiv | 2026-05-07 | - |  |
@@ -166,6 +171,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Robotic Data Inoculation**](https://arxiv.org/abs/2610.39054) | arXiv | 2026-10-28 | [Project](https://data-inoculation.github.io/) |  |
 | [**Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation**](https://arxiv.org/abs/2610.29264) | arXiv | 2026-10-21 | ![Star](https://img.shields.io/github/stars/LogosIntelligenceLab/TIDE?style=social&label=Star) [GitHub](https://github.com/LogosIntelligenceLab/TIDE) |  |
 | [**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**](https://arxiv.org/abs/2609.20659) | arXiv | 2026-09-17 | [Project](https://hil-umi.github.io/) |  |
 | [**AutoIntervene: Calibrated Intervention for Action-Chunking Imitation Learning Policies**](https://arxiv.org/abs/2608.07065) | arXiv | 2026-08-07 | [Project](https://aus.bot/research/autointervene/) |  |
@@ -182,6 +188,9 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation**](https://arxiv.org/abs/2612.10470) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/Adonis-galaxy/RoboCodeVerse?style=social&label=Star) [GitHub](https://github.com/Adonis-galaxy/RoboCodeVerse) |  |  
+| [**ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning**](https://arxiv.org/abs/2610.39429) | arXiv | 2026-10-29 | [Project](https://njawale42.github.io/ScheduleGen/) |  |  
+| [**Gym-Anything for Robotics: Scaling physical simulations with digital agents**](https://arxiv.org/abs/2610.40565) | arXiv | 2026-10-29 | ![Star](https://img.shields.io/github/stars/gym-anything/robotics?style=social&label=Star) [GitHub](https://github.com/gym-anything/robotics) |  |  
 | [**Grounded-Dreamer: Robot Learning from World Model Synthetic Data with Physical Grounding**](https://arxiv.org/abs/2610.13164) | arXiv | 2026-10-09 | [Project](https://fffstrong.github.io/Grounded-Dreamer/) |  |  
 | [**RoboCousin: Build Your Own Simulation Playground for Robust Bimanual Robotic Manipulation**](https://arxiv.org/abs/2609.08339) | arXiv | 2026-09-08 | - |  |  
 | [**GIF: Agentic Generation of Interactive and Functional Object Compositions for Robot Learning**](https://arxiv.org/abs/2609.05927) | arXiv | 2026-09-05 | - |  |  
@@ -244,6 +253,7 @@
 |:--------|:--------:|:--------:|:--------:|
 | [**MATE: Multi-Agent Virtual Teleoperation Platform for Humanoid Collaboration Data Collection**](https://arxiv.org/abs/2609.26520) | arXiv | 2026-09-22 | [Project](https://yerik-yu.github.io/MATE/) |  |  
 | [**AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation**](https://arxiv.org/abs/2607.21588) | arXiv | 2026-07-23 | [Project](https://axisaiorg.github.io/AXIS-V1/) |  |  
+| [**CrowdMAPS: Crowdsourcing Multiple Actions per State for Real-World Imitation Learning**](https://arxiv.org/abs/2611.15078) | CoRL 2026 | 2026-11-11 | [Project](https://yilongsong.github.io/CrowdMAPS/) |  |  
 | [**COBALT: Crowdsourcing Robot Learning via Cloud-Based Teleoperation with Smartphones**](https://arxiv.org/abs/2605.19138) | ICRA 2026 | 2026-05-18 | ![Star](https://img.shields.io/github/stars/pairlab/COBALT?style=social&label=Star) [GitHub](https://github.com/pairlab/COBALT) |  |  
 | [**EgoZero: Robot Learning from Smart Glasses**](https://arxiv.org/abs/2505.20290) | arXiv | 2025-05-26 | ![Star](https://img.shields.io/github/stars/vliu15/egozero?style=social&label=Star) [GitHub](https://github.com/vliu15/egozero) | Aria Glasses |  
 | [**AR2-D2: Training a Robot Without a Robot**](https://arxiv.org/abs/2306.13818) | CoRL 2023 | 2023-06-23 | ![Star](https://img.shields.io/github/stars/jiafei1224/AR2-D2?style=social&label=Star) [GitHub](https://github.com/jiafei1224/AR2-D2) |  |
@@ -267,6 +277,8 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**](https://arxiv.org/abs/2612.10940) | arXiv | 2026-12-07 | [Project](https://zhuikicn.github.io/OneExo-project-page/) |  |
+| [**DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow**](https://arxiv.org/abs/2611.40688) | arXiv | 2026-11-30 | [Project](https://gistailab.github.io/demoflow/) |  |
 | [**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**](https://arxiv.org/abs/2610.06850) | arXiv | 2026-10-05 | [Project](https://sirui-xu.github.io/InterMimicGen/) |  |
 | [**Dream4ACT: A Shared Visual Action Interface for Multi-Embodiment Video-Action Modeling**](https://arxiv.org/abs/2609.40153) | arXiv | 2026-09-30 | - |  |
 | [**DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models**](https://arxiv.org/abs/2609.12316) | arXiv | 2026-09-11 | [Project](https://prpl-group.com/datafarm/) |  |
@@ -318,6 +330,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data**](https://arxiv.org/abs/2610.38221) | CoRLW 2026 | 2026-10-28 | [Project](https://github.com/jiuyixu25/CuraEval) |  |
 | [**What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study**](https://arxiv.org/abs/2610.18869) | arXiv | 2026-10-13 | [Project](https://axis-bench.github.io/) |  |
 | [**SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation**](https://arxiv.org/abs/2608.04196) | arXiv | 2026-08-04 | [Project](https://lin-nie.github.io/SiMDex/) |  |
 | [**HiFi-UMI: Learning Deployable Manipulation Policies from High-Fidelity UMI Data Alone**](https://arxiv.org/abs/2607.25895) | arXiv | 2026-07-28 | [Project](https://cloud.simpleai.tech/simple-world-lab/hifi-umi/) |  |
@@ -355,6 +368,8 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**JEV-WAM: In-Context Learning from Human Ego Demonstrations**](https://arxiv.org/abs/2612.09104) | arXiv | 2026-12-05 | ![Star](https://img.shields.io/github/stars/primorLee/JEV-WAM?style=social&label=Star) [GitHub](https://github.com/primorLee/JEV-WAM) | |
+| [**F<sup>3</sup>: What Makes Good Experience in World-Action Models?**](https://arxiv.org/abs/2611.24708) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/RSIScience/F-3?style=social&label=Star) [GitHub](https://github.com/RSIScience/F-3) | |
 | [**RARA: Robust Policy Fine-Tuning through Retrieval-Anchored Representation Alignment for Robotic Manipulation**](https://arxiv.org/abs/2610.13578) | arXiv | 2026-10-09 | ![Star](https://img.shields.io/github/stars/Shua-Kang/RARA?style=social&label=Star) [GitHub](https://github.com/Shua-Kang/RARA) | |
 | [**Training-free Behavior Cloning**](https://arxiv.org/abs/2609.30134) | arXiv | 2026-09-24 | - | |
 | [**Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**](https://arxiv.org/abs/2608.24042) | arXiv | 2026-08-25 | [Project](https://hoar012.github.io/HSR-Project/) | |
@@ -388,6 +403,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study**](https://arxiv.org/abs/2611.41666) | arXiv | 2026-11-30 | [Project](https://mrdinghr.github.io/see-less-act-better/) |  |
 | [**Goal Images Are Control Targets: Spatially-Grounded Goal-Image Synthesis for Robotic Manipulation**](https://arxiv.org/abs/2610.24885) | arXiv | 2026-10-17 | ![Star](https://img.shields.io/github/stars/Riddhi-Chatterjee/SGE-Goal?style=social&label=Star) [GitHub](https://github.com/Riddhi-Chatterjee/SGE-Goal) |  |
 | [**StereoEngine: Scaling Stereo Bimanual Robot Data without Stereo Cameras**](https://arxiv.org/abs/2610.12734) | arXiv | 2026-10-08 | ![Star](https://img.shields.io/github/stars/General-Robo/EASG?style=social&label=Star) [GitHub](https://github.com/General-Robo/EASG) |  |
 | [**Robotizing Human Videos with Physically Consistent Interactions**](https://arxiv.org/abs/2610.06137) | arXiv | 2026-10-05 | [Project](https://jacquescheng.github.io/robotize-consistent-interaction/) |  |
@@ -441,6 +457,19 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Genius-Holo: Unified Robot Learning with Semantic World Prediction**](https://arxiv.org/abs/2612.15208) | arXiv | 2026-12-09 | - |
+| [**Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data**](https://arxiv.org/abs/2612.15177) | arXiv | 2026-12-09 | - |
+| [**Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models**](https://arxiv.org/abs/2612.15069) | arXiv | 2026-12-09 | ![Star](https://img.shields.io/github/stars/kevin2000A/LendMeYourHands?style=social&label=Star) [GitHub](https://github.com/kevin2000A/LendMeYourHands) |
+| [**ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos**](https://arxiv.org/abs/2612.09925) | arXiv | 2026-12-06 | [Project](https://beomjun02.github.io/conact/) |
+| [**DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data**](https://arxiv.org/abs/2612.09718) | arXiv | 2026-12-06 | ![Star](https://img.shields.io/github/stars/zhaorw02/DexWAM?style=social&label=Star) [GitHub](https://github.com/zhaorw02/DexWAM) |
+| [**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**](https://arxiv.org/abs/2612.06185) | arXiv | 2026-12-03 | [Project](https://sunzhihao18.github.io/WAX) |
+| [**Gravis: Embodied-Native Pretraining for Generalizable World Action Models**](https://arxiv.org/abs/2611.40617) | arXiv | 2026-11-30 | ![Star](https://img.shields.io/github/stars/shengshu-ai/Motubrain-2.0?style=social&label=Star) [GitHub](https://github.com/shengshu-ai/Motubrain-2.0) |
+| [**G0.7: Scaling Up a Fast World Action Model with Long Context**](https://arxiv.org/abs/2611.31822) | arXiv | 2026-11-24 | [Project](https://www.galaxea-ai.com/zh/model-g07.html) |
+| [**The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation**](https://arxiv.org/abs/2611.36563) | arXiv | 2026-11-26 | ![Star](https://img.shields.io/github/stars/g0kul6/counterfactual-reward-study?style=social&label=Star) [GitHub](https://github.com/g0kul6/counterfactual-reward-study) |
+| [**EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?**](https://arxiv.org/abs/2611.30490) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/PuzhenYuan/EgoStudy?style=social&label=Star) [GitHub](https://github.com/PuzhenYuan/EgoStudy) |
+| [**SWAM: Scaling World Action Models with Cross-Modal Alignment**](https://arxiv.org/abs/2611.12870) | arXiv | 2026-11-09 | ![Star](https://img.shields.io/github/stars/shaaaaron/SWAM?style=social&label=Star) [GitHub](https://github.com/shaaaaron/SWAM) |
+| [**Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation**](https://arxiv.org/abs/2611.07229) | arXiv | 2026-11-04 | ![Star](https://img.shields.io/github/stars/Yewandou7/spatial_umi_dream?style=social&label=Star) [GitHub](https://github.com/Yewandou7/spatial_umi_dream) |
+| [**TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation**](https://arxiv.org/abs/2610.40349) | arXiv | 2026-10-29 | ![Star](https://img.shields.io/github/stars/touchbridge2026/TouchBridge?style=social&label=Star) [GitHub](https://github.com/touchbridge2026/TouchBridge) |
 | [**Ego-CEVR: Learning Cross-Embodiment Visual Representations from Human Egocentric Videos**](https://arxiv.org/abs/2610.37509) | arXiv | 2026-10-27 | - |
 | [**EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions**](https://arxiv.org/abs/2610.31845) | arXiv | 2026-10-22 | ![Star](https://img.shields.io/github/stars/LinShan-Bin/EgoForesight?style=social&label=Star) [GitHub](https://github.com/LinShan-Bin/EgoForesight) |
 | [**Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation**](https://arxiv.org/abs/2609.24411) | arXiv | 2026-09-21 | ![Star](https://img.shields.io/github/stars/air-embodied-brain/Zeva?style=social&label=Star) [GitHub](https://github.com/air-embodied-brain/Zeva) |
@@ -481,6 +510,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Streaming Visual Memory for Generative World-Action Models**](https://arxiv.org/abs/2611.40433) | arXiv | 2026-11-30 | - |  |
 | [**AtomicRL: Atomic Reinforcement Learning for Long-Horizon Robotic Manipulation**](https://arxiv.org/abs/2610.30097) | arXiv | 2026-10-21 | - |  |
 | [**Self-Supervised Keyframe Discovery for Horizon-Invariant Behavior Cloning**](https://arxiv.org/abs/2610.10857) | arXiv | 2026-10-07 | ![Star](https://img.shields.io/github/stars/prabinrath/keyframe-mnemonics?style=social&label=Star) [GitHub](https://github.com/prabinrath/keyframe-mnemonics) |  |
 | [**HINT: Human-Intent Inception for Long-Horizon Robot Manipulation**](https://arxiv.org/abs/2609.02653) | arXiv | 2026-09-02 | [Project](https://robot-hint.github.io/) |  |
@@ -594,6 +624,8 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**What Do Continual World Action Models Actually Forget?**](https://arxiv.org/abs/2612.13298) | arXiv | 2026-12-08 | [Project](https://vgthengane.github.io/clwams) |  |
+| [**PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models**](https://arxiv.org/abs/2612.01467) | arXiv | 2026-12-01 | ![Star](https://img.shields.io/github/stars/bigmbigk/ponix?style=social&label=Star) [GitHub](https://github.com/bigmbigk/ponix) |  |
 | [**T2S: Tokenized Skill Scaling for Lifelong Imitation Learning**](https://arxiv.org/abs/2508.01167) | ICRA 2026 | 2025-08-12 | - |  |
 | [**Dynamic Mixture of Progressive Parameter-Efficient Expert Library for Lifelong Robot Learning**](https://arxiv.org/abs/2506.05985) | TMLR 2026 | 2025-06-06 | - |  |
 | [**Policy Compatible Skill Incremental Learning via Lazy Learning Interface**](https://arxiv.org/abs/2509.20612) | NeurIPS 2025 | 2025-09-24 | ![Star](https://img.shields.io/github/stars/L2dulgi/SIL-C?style=social&label=Star) [GitHub](https://github.com/L2dulgi/SIL-C) |  |
@@ -628,6 +660,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation**](https://arxiv.org/abs/2611.07881) | arXiv | 2026-11-05 | [Project](https://yijionglin.github.io/tactilelab/) |  |
 | [**RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks**](https://arxiv.org/abs/2610.18835) | arXiv | 2026-10-13 | ![Star](https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=social&label=Star) [GitHub](https://github.com/robosimstudio/robosimstudio) |  |
 | [**ForceTwin: Physics-informed Digital Twins for Robotic Manipulation from Instrumented Human Interaction**](https://arxiv.org/abs/2609.21751) | arXiv | 2026-09-18 | [Project](https://timengelbracht.de/forcetwin-website/) |  |
 | [**DEXTERA: From a Single Image to Deployable Dexterous Manipulation via Real-to-Sim-to-Real**](https://arxiv.org/abs/2609.21045) | arXiv | 2026-09-17 | [Project](https://dextera-project.github.io/) |  |
@@ -676,11 +709,15 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Reading Geometric Anchors: Viewpoint Generalization in Imitation Learning for Robotic Manipulation with RGB-Only Deployment**](https://arxiv.org/abs/2611.32162) | arXiv | 2026-11-24 | - | |
+| [**Towards Pose-Robust Few-Shot Vision-Language-Action Models**](https://arxiv.org/abs/2611.24360) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/peacelwh/WACO?style=social&label=Star) [GitHub](https://github.com/peacelwh/WACO) | |
+| [**PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation**](https://arxiv.org/abs/2611.11798) | arXiv | 2026-11-09 | [Project](https://pairrobot.github.io/) | |
 | [**Look Before You Act: Bridging Active Perception and Vision-Language-Action Models via Observation-Aligned Data Adaptation**](https://arxiv.org/abs/2610.23378) | arXiv | 2026-10-16 | - | |
 | [**AnyViewDex: View-Invariant Dexterous Manipulation from RGB Observations**](https://arxiv.org/abs/2609.20107) | arXiv | 2026-09-17 | [Project](https://anyviewdex.github.io/) | |
 | [**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**](https://arxiv.org/abs/2609.18514) | arXiv | 2026-09-16 | ![Star](https://img.shields.io/github/stars/ShuaiZhou302/ActiveScale?style=social&label=Star) [GitHub](https://github.com/ShuaiZhou302/ActiveScale) | |
 | [**ARGUS: Aligning Robot Scene Geometry Under Shifting Views with Large 3D Vision Models**](https://arxiv.org/abs/2608.05579) | arXiv | 2026-08-06 | [Project](https://rsathua.github.io/ARGUS/) | |
 | [**OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation**](https://arxiv.org/abs/2608.01066) | arXiv | 2026-08-02 | - | |
+| [**VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning**](https://arxiv.org/abs/2612.10381) | AAAI 2027 | 2026-12-07 | [Project](https://vmvla.github.io/) | |
 | [**Pix2Act: Image-Space Manipulation Policies with Equivariant Augmentation**](https://arxiv.org/abs/2607.11167) | arXiv | 2026-07-13 | [Project](https://haojhuang.github.io/pix2act_page/) | |
 | [**From Fixed to Free Cameras: Calibration-Free View-Robust Vision-Language-Action Model**](https://arxiv.org/abs/2607.05396) | arXiv | 2026-07-06 | [Project](https://alibaba-damo-academy.github.io/CamVLA/) | |
 | [**Learning to See While Learning to Act: Diffusion Models for Active Perception in Robot Imitation**](https://arxiv.org/abs/2606.23625) | arXiv | 2026-06-22 | [Project](https://see2act.github.io/) | |
@@ -744,6 +781,9 @@
 
 | Title | Venue | Date | Code |
 |:------|:-----:|:----:|:-----:|
+| [**CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts**](https://arxiv.org/abs/2612.01901) | arXiv | 2026-12-01 | - |
+| [**ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling**](https://arxiv.org/abs/2611.32098) | arXiv | 2026-11-24 | - |
+| [**AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data**](https://arxiv.org/abs/2611.03815) | arXiv | 2026-11-02 | ![Star](https://img.shields.io/github/stars/airoa-org/AIRoA-0?style=social&label=Star) [GitHub](https://github.com/airoa-org/AIRoA-0) |
 | [**KODA: Kinematics--Observation Data Alignment for Humanoid Learning from Human Egocentric Demonstration**](https://arxiv.org/abs/2610.21152) | arXiv | 2026-10-15 | ![Star](https://img.shields.io/github/stars/Gamma-Robot/KODA?style=social&label=Star) [GitHub](https://github.com/Gamma-Robot/KODA) |
 | [**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**](https://arxiv.org/abs/2609.39403) | arXiv | 2026-09-30 | [Project](https://xpeng-robotics.github.io/ironmind/) |
 | [**EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation**](https://arxiv.org/abs/2609.37181) | arXiv | 2026-09-29 | ![Star](https://img.shields.io/github/stars/OpenDriveLab/EgoHumanoid-V2?style=social&label=Star) [GitHub](https://github.com/OpenDriveLab/EgoHumanoid-V2) |
@@ -777,6 +817,8 @@
 
 | Title | Venue | Date | Code |
 |:------|:-----:|:----:|:-----:|
+| [**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**](https://arxiv.org/abs/2612.05268) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/qiweili00/CrossWAM?style=social&label=Star) [GitHub](https://github.com/qiweili00/CrossWAM) |
+| [**UA-WAM: Unified Action Representation For World Action Model**](https://arxiv.org/abs/2612.03374) | arXiv | 2026-12-02 | - |
 | [**SkelWAM: A Skeleton-Guided World-Action Model for Zero-Shot Cross-Embodiment Manipulation**](https://arxiv.org/abs/2609.21983) | arXiv | 2026-09-18 | [Project](http://www.liukepku.com/skelwam/index.html) |
 | [**UniCross: Unified Cross-Skill Dexterous Manipulation Synthesis**](https://arxiv.org/abs/2607.28198) | arXiv | 2026-07-30 | [Project](https://zdchan.github.io/UniCross/) |
 | [**SPACE: Enabling Learning from Cross-Robot Data Toward Generalist Policies**](https://arxiv.org/abs/2606.24049) | arXiv | 2026-06-23 | [Project](https://haeone.site/space-website/) |
@@ -805,6 +847,7 @@
 
 | Title | Venue | Date | Code |
 |:------|:-----:|:----:|:-----:|
+| [**AsymEEF: Bimanual Manipulation with Asymmetric End Effectors**](https://arxiv.org/abs/2611.20557) | arXiv | 2026-11-16 | [Project](https://img.shields.io/github/stars/robot-i-o/rio?style=social&label=Star) [GitHub](https://asymeef.vercel.app/) |
 | [**RIO: Flexible Real-Time Robot I/O for Cross-Embodiment Robot Learning**](https://arxiv.org/abs/2605.11564) | RSS 2026 | 2026-05-12 | ![Star](https://img.shields.io/github/stars/robot-i-o/rio?style=social&label=Star) [GitHub](https://github.com/robot-i-o/rio) |
 | [**RoboOS: A Hierarchical Embodied Framework for Cross-Embodiment and Multi-Agent Collaboration**](https://arxiv.org/abs/2505.03673) | arXiv | 2025-05-06 | ![Star](https://img.shields.io/github/stars/FlagOpen/RoboOS?style=social&label=Star) [GitHub](https://github.com/FlagOpen/RoboOS) |
 | [**LEGATO: Cross-Embodiment Imitation Using a Grasping Tool**](https://arxiv.org/abs/2411.03682) | RA-L 2025 | 2024-11-06 | ![Star](https://img.shields.io/github/stars/UT-HCRL/LEGATO?style=social&label=Star) [GitHub](https://github.com/UT-HCRL/LEGATO) |
@@ -818,8 +861,29 @@
 ## Agent
 <!-- |  Title  |   Venue  |   Date   |   Code   |   Notes  |
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
-|  Title  |   Venue  |   Date   |   Code   | 
+|  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**](https://arxiv.org/abs/2612.17172) | arXiv | 2026-12-10 | ![Star](https://img.shields.io/github/stars/DAGroup-PKU/PyRUA-Lean?style=social&label=Star) [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) | |
+| [**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**](https://arxiv.org/abs/2612.17072) | arXiv | 2026-12-10 | [Project](https://robot-opensauce.github.io/) | |
+| [**Dataset as Policy: Generalizing Dexterity through Agentic Composition**](https://arxiv.org/abs/2612.14378) | arXiv | 2026-12-09 | [Project](https://jingliangli.com/DaP/) | |
+| [**PhysGuide: Steering Robotic Actions through Active Physical Perception**](https://arxiv.org/abs/2612.13239) | arXiv | 2026-12-08 | - | |
+| [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | arXiv | 2026-12-05 | ![Star](https://img.shields.io/github/stars/xiyuanyang45/FlashRobo?style=social&label=Star) [GitHub](https://github.com/xiyuanyang45/FlashRobo) | |
+| [**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**](https://arxiv.org/abs/2612.06252) | arXiv | 2026-12-03 | - | |
+| [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/roboterax/Fast-RUA?style=social&label=Star) [GitHub](https://github.com/roboterax/Fast-RUA) | |
+| [**WASD: Writing Agents Steer Dreams**](https://arxiv.org/abs/2612.02446) | arXiv | 2026-12-01 | [Project](https://wasd-tasl.github.io/) | |
+| [**EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation**](https://arxiv.org/abs/2611.31173) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/Markus-xu/EmboEagle?style=social&label=Star) [GitHub](https://github.com/Markus-xu/EmboEagle) | |
+| [**CoachSI: Self-Improvement of Robot Policies with a Language Coach**](https://arxiv.org/abs/2611.25529) | arXiv | 2026-11-19 | [Project](https://tlxhlll.github.io/CoachSI/) | |
+| [**InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation**](https://arxiv.org/abs/2611.22584) | arXiv | 2026-11-17 | [Project](https://lingwupro.github.io/InteractVLA/) | |
+| [**Training Reasoning Models in Simulation to Natively Use Real Robots**](https://arxiv.org/abs/2611.18562) | arXiv | 2026-11-13 | ![Star](https://img.shields.io/github/stars/mit-han-lab/pear?style=social&label=Star) [GitHub](https://github.com/mit-han-lab/pear) | |
+| [**Flip Anything with Agentic Robotics Self-Learning**](https://arxiv.org/abs/2611.11941) | arXiv | 2026-11-09 | [Project](https://berkeleyautomation.github.io/flipanything/) | |
+| [**ReSkill: Selective Self-Improvement for Robot Manipulation**](https://arxiv.org/abs/2611.10510) | arXiv | 2026-11-07 | ![Star](https://img.shields.io/github/stars/ZainZh/ReSkill?style=social&label=Star) [GitHub](https://github.com/ZainZh/ReSkill) | |
+| [**On Agentic Manipulation Policies**](https://arxiv.org/abs/2611.09892) | arXiv | 2026-11-06 | ![Star](https://img.shields.io/github/stars/apple-aiml-research/ml-amp?style=social&label=Star) [GitHub](https://github.com/apple-aiml-research/ml-amp) | |
+| [**Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement**](https://arxiv.org/abs/2611.08318) | arXiv | 2026-11-05 | ![Star](https://img.shields.io/github/stars/DAGroup-PKU/PyRUA-Lean?style=social&label=Star) [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/RSIJudge) | |
+| [**World In-Context Learning for Agentic Robot Manipulation**](https://arxiv.org/abs/2611.12885) | arXiv | 2026-11-03 | ![Star](https://img.shields.io/github/stars/ArcheOne-AI/RoboScript?style=social&label=Star) [GitHub](https://github.com/ArcheOne-AI/RoboScript) | |
+| [**Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation**](https://arxiv.org/abs/2611.011121) | arXiv | 2026-10-31 | ![Star](https://img.shields.io/github/stars/lose4578/Auriga?style=social&label=Star) [GitHub](https://github.com/lose4578/Auriga) | |
+| [**RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory**](https://arxiv.org/abs/2610.42141) | arXiv | 2026-10-30 | ![Star](https://img.shields.io/github/stars/roboarchitect-ai/RoboArchitect?style=social&label=Star) [GitHub](https://github.com/roboarchitect-ai/RoboArchitect) | |
+| [**CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic**](https://arxiv.org/abs/2610.40799) | arXiv | 2026-10-29 | ![Star](https://img.shields.io/github/stars/waltstephen/CaPtain?style=social&label=Star) [GitHub](https://github.com/waltstephen/CaPtain) | |
+| [**LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks**](https://arxiv.org/abs/2610.40016) | arXiv | 2026-10-29 | ![Star](https://img.shields.io/github/stars/Enqiao-Lu/LOGIV?style=social&label=Star) [GitHub](https://github.com/Enqiao-Lu/LOGIV) | |
 | [**RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding**](https://arxiv.org/abs/2610.36533) | arXiv | 2026-10-27 | [Project](https://roboauto-ai.github.io/) | |
 | [**Profiling a Frontier Agent with EBench: From Direct Control to Harness with Policy**](https://arxiv.org/abs/2610.35832) | arXiv | 2026-10-26 | [Project](https://internrobotics.github.io/EBench-Astra-Tech-Report/) | |
 | [**Agentic World Action Models**](https://arxiv.org/abs/2610.30136) | arXiv | 2026-10-21 | ![Star](https://img.shields.io/github/stars/ucd-dare/DuoMind?style=social&label=Star) [GitHub](https://github.com/ucd-dare/DuoMind) | |
@@ -866,6 +930,7 @@
 | [**SOMA: Strategic Orchestration and Memory-Augmented System for Vision-Language-Action Model Robustness via In-Context Adaptation**](https://arxiv.org/abs/2603.24060) | IROS 2026 | 2026-03-25 | ![Star](https://img.shields.io/github/stars/LZY-1021/SOMA?style=social&label=Star) [GitHub](https://github.com/LZY-1021/SOMA) | |
 | [**RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks**](https://arxiv.org/abs/2603.11558) | ECCV 2026 | 2026-03-12 | ![Star](https://img.shields.io/github/stars/RoboClaw-Robotics/RoboClaw?style=social&label=Star) [GitHub](https://github.com/RoboClaw-Robotics/RoboClaw) | |
 | [**Decompose and Recompose: Reasoning New Skills from Existing Abilities for Cross-Task Robotic Manipulation**](https://arxiv.org/abs/2605.01448) | ICML 2026 | 2026-05-02 | - | |
+| [**CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation**](https://arxiv.org/abs/2603.22435) | ICML 2026 | 2026-03-23 | ![Star](https://img.shields.io/github/stars/capgym/cap-x?style=social&label=Star) [GitHub](https://github.com/capgym/cap-x) | |
 | [**Evolve Vision-Language-Action Model into an Agent with On-the-fly Tool-use**](https://arxiv.org/abs/2608.14047) | CVPR-F 2026 | 2026-08-14 | - | |
 | [**VLA<sup>2</sup>: Empowering Vision-Language-Action Models with an Agentic Framework for Unseen Concept Manipulation**](https://arxiv.org/abs/2510.14902) | arXiv | 2025-10-16 | ![Star](https://img.shields.io/github/stars/OpenHelix-Team/VLA-2?style=social&label=Star) [GitHub](https://github.com/OpenHelix-Team/VLA-2) | |
 | [**Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents**](https://arxiv.org/abs/2505.23450) | arXiv | 2025-05-29 | ![Star](https://img.shields.io/github/stars/Agentic-Robot/agentic-robot?style=social&label=Star) [GitHub](https://github.com/Agentic-Robot/agentic-robot) | |
@@ -878,6 +943,10 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**](https://arxiv.org/abs/2611.32016) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/aim-uofa/RoboHarness-RL?style=social&label=Star) [GitHub](https://github.com/aim-uofa/RoboHarness-RL) | |
+| [**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**](https://arxiv.org/abs/2611.27182) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/UMass-Embodied-AGI/TripwireAgent?style=social&label=Star) [GitHub](https://github.com/UMass-Embodied-AGI/TripwireAgent) | |
+| [**MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation**](https://arxiv.org/abs/2611.25105) | arXiv | 2026-11-18 | [Project](https://research.nvidia.com/labs/lpr/mawam/) |  |
+| [**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**](https://arxiv.org/abs/2611.22275) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/EESC-LabRoM/open-vocab-shared-autonomy?style=social&label=Star) [GitHub](https://github.com/heaveho-humanoid/Heave-Ho) |  |
 | [**Generative Action-Chunk Sampling for Adaptive Stiffness Control in Physical Human-Robot Collaboration**](https://arxiv.org/abs/2608.25284) | arXiv | 2026-08-26 | - |  |
 | [**From Perception to Assistance: Open-Vocabulary Shared Autonomy for Robotic Manipulation**](https://arxiv.org/abs/2607.17323) | arXiv | 2026-07-19 | ![Star](https://img.shields.io/github/stars/EESC-LabRoM/open-vocab-shared-autonomy?style=social&label=Star) [GitHub](https://github.com/EESC-LabRoM/open-vocab-shared-autonomy) |  |
 | [**Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies**](https://arxiv.org/abs/2606.16490) | arXiv | 2026-06-15 | [Project](https://cyc0429.github.io/sai-project-page/) |  |
@@ -913,6 +982,9 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**](https://arxiv.org/abs/2612.17024) | arXiv | 2026-12-10 | - |  |
+| [**Noise-Space Safety Corrector for Vision-Language-Action Models**](https://arxiv.org/abs/2612.03665) | arXiv | 2026-12-02 | - |  |
+| [**Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety**](https://arxiv.org/abs/2611.17566) | arXiv | 2026-11-12 | [Project](https://vlm-hazard-riskfield.github.io/) |  |
 | [**TAIL-Safe: Task-Agnostic Safety Monitoring for Imitation Learning Policies**](https://arxiv.org/abs/2605.01195) | arXiv | 2026-05-02 | ![Star](https://img.shields.io/github/stars/riadahmedunh/tail_safe?style=social&label=Star) [GitHub](https://github.com/riadahmedunh/tail_safe) |  |
 | [**VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models**](https://arxiv.org/abs/2604.03956) | ACLW 2026 | 2026-04-05 | - |  |
 | [**Provably Safe Trajectory Generation for Manipulators Under Motion and Environmental Uncertainties**](https://arxiv.org/abs/2603.09083) | arXiv | 2026-03-10 | - |  |
