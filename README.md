@@ -245,6 +245,7 @@ For learning-based action modeling, we further organize existing methods into th
 | [**Jacquard: A Large Scale Dataset for Robotic Grasp Detection**](https://arxiv.org/abs/1803.11469) | IROS 2018 | 2018-03-30 | [Project](https://jacquard.liris.cnrs.fr/) | |
 | [Cornell: **Efficient Grasping from RGBD Images: Learning Using a New Rectangle Representation**](https://ieeexplore.ieee.org/document/5980145) | ICRA 2011 | 2011-08 | - | |
 | _6-DoF Grasp_ |
+| [**GraspPanda: An Open-Source Toolbox and Benchmark for Robotic Grasping**](https://dr-scv.github.io/GraspPanda/) | - | 2026-09-08 | ![Star](https://img.shields.io/github/stars/Dr-SCV/GraspPanda?style=social&label=Star) [GitHub](https://github.com/Dr-SCV/GraspPanda) | |
 | [**GraspFactory: A Large Object-Centric Grasping Dataset**](https://arxiv.org/abs/2509.20550) | CoRLW 2025 | 2025-09-24 | ![Star](https://img.shields.io/github/stars/AutodeskRoboticsLab/graspfactory?style=social&label=Star) [GitHub](https://github.com/AutodeskRoboticsLab/graspfactory) | |
 | [**MapleGrasp: Mask-guided Feature Pooling for Language-driven Efficient Robotic Grasping**](https://arxiv.org/abs/2506.06535) | WACV 2026 | 2025-06-06 | - | |
 | [**GraspClutter6D: A Large-scale Real-world Dataset for Robust Perception and Grasping in Cluttered Scenes**](https://arxiv.org/abs/2504.06866) | RA-L 2025 | 2025-04-09 | [Project](https://sites.google.com/view/graspclutter6d) | |
