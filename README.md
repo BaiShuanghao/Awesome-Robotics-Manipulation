@@ -276,6 +276,7 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics**](https://github.com/CLICKPCLICK/modo-sim) | GitHub | 2026-12-12 | ![Star](https://img.shields.io/github/stars/CLICKPCLICK/modo-sim?style=social&label=Star) [GitHub](https://github.com/CLICKPCLICK/modo-sim) | |
 | [**What to Follow in In-Context Imitation Learning**](https://arxiv.org/abs/2612.16879) | arXiv | 2026-12-10 | ![Star](https://img.shields.io/github/stars/xianjiedai/OPTIC?style=social&label=Star) [GitHub](https://github.com/xianjiedai/OPTIC) | |
 | [**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**](https://arxiv.org/abs/2611.16374) | arXiv | 2026-11-12 | ![Star](https://img.shields.io/github/stars/HeegerGao/ManiLadder-Benchmark?style=social&label=Star) [GitHub](https://github.com/HeegerGao/ManiLadder-Benchmark) | |
 | [**SO-101 Bench: Accessible Spatial Manipulation**](https://arxiv.org/abs/2610.36420) | arXiv | 2026-10-27 | ![Star](https://img.shields.io/github/stars/5hadytru/so101_bench?style=social&label=Star) [GitHub](https://github.com/5hadytru/so101_bench) | |
