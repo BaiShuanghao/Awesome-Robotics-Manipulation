@@ -141,7 +141,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
-| _Medical Science_|
+| _Medical Science_ |
 | [**From Freehand Demonstrations to Autonomous Robotic Ultrasound: An Anatomy-Anchored Learning Framework**](https://arxiv.org/abs/2610.32525) | arXiv | 2026-10-23 | - | |
 | [**Trajectory Divergence Horizon Decision for Reliable Dual-Arm Surgical Subtask Manipulation**](https://arxiv.org/abs/2608.09125) | arXiv | 2026-08-10 | - | |
 | [**Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning**](https://arxiv.org/abs/2608.11204) | arXiv | 2026-08-11 | - | |
@@ -171,6 +171,7 @@
 | [**RoboCulture: A Robotics Platform for Automated Biological Experimentation**](https://arxiv.org/abs/2505.14941) | arXiv | 2025-05-20 | - | |
 | [**Real-Time Spatiotemporal Assistance for Micromanipulation Using Imitation Learning**](https://ieeexplore.ieee.org/document/10436348/) | RA-L 2024 | 2024-02-14 | - | |
 | _Chemical_ |
+| [**LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories**](https://arxiv.org/abs/2612.16223) | arXiv | 2026-10-10 | ![Star](https://img.shields.io/github/stars/no-guess/LabFixer?style=social&label=Star) [GitHub](https://github.com/no-guess/LabFixer) | |
 | [**Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments**](https://arxiv.org/abs/2602.09430) | arXiv | 2026-02-10 | - | |
 | [**CAPER: Constrained and Procedural Reasoning for Robotic Scientific Experiments**](https://arxiv.org/abs/2602.09367) | arXiv | 2026-02-10 | - | |
 | [**A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand**](https://pubs.acs.org/doi/10.1021/jacs.4c17738) | JACS 2025 | 2025-03-08 | - | |

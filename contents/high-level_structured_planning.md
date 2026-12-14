@@ -65,6 +65,8 @@
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**](https://arxiv.org/abs/2612.16912) | arXiv | 2026-12-10 | [Project](https://123qwedsa123.github.io/CodeScaff/) | |
+| [**Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents**](https://arxiv.org/abs/2612.05002) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/Harbara-Ai/ManipISA?style=social&label=Star) [GitHub](https://github.com/Harbara-Ai/ManipISA) | |
+| [**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**](https://arxiv.org/abs/2611.40563) | arXiv | 2026-11-30 | [Project](https://hollow2003.github.io/CaAP-ProjectPage/) | |
 | [**LEAP: Lean as Policy for Verifiable Robot Control**](https://arxiv.org/abs/2611.36564) | arXiv | 2026-11-26 | ![Star](https://img.shields.io/github/stars/WeichenFan/LEAP?style=social&label=Star) [GitHub](https://github.com/WeichenFan/LEAP) | |
 | [**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**](https://arxiv.org/abs/2610.02459) | arXiv | 2026-10-01 | [Project](https://openrua.sh/) ![Star](https://img.shields.io/github/stars/terminalworld/OpenRUA?style=social&label=Star) [GitHub](https://github.com/terminalworld/OpenRUA) | |
 | [**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**](https://arxiv.org/abs/2611.40331) | arXiv | 2026-11-30 | ![Star](https://img.shields.io/github/stars/Jianghanxiao/pixel-code-policy-repo?style=social&label=Star) [GitHub](https://github.com/Jianghanxiao/pixel-code-policy-repo) | |
@@ -130,7 +132,9 @@
 | [**From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment**](https://arxiv.org/abs/2502.01828) | RSS 2025 | 2025-02-03 | - |  |
 | [Matcha: **Chat with the Environment: Interactive Multimodal Perception Using Large Language Models**](https://arxiv.org/abs/2303.08268) | IROS 2023 | 2023-03-14 | ![Star](https://img.shields.io/github/stars/xf-zhao/Matcha-agent?style=social&label=Star) [GitHub](https://github.com/xf-zhao/Matcha-agent) |  |
 | _Reward Reasoning_ |
+| [**TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events**](https://arxiv.org/abs/2612.17163) | arXiv | 2026-12-10 | [Project](https://zijian-wu.github.io/TouchMeter/) |  |
 | [**ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions**](https://arxiv.org/abs/2611.38804) | arXiv | 2026-11-28 | [Project](https://progressflip.github.io/) |  |
+| [**Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation**](https://arxiv.org/abs/2611.24926) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/NVlabs/Grana?style=social&label=Star) [GitHub](https://github.com/NVlabs/Grana) |  |
 | [**Predictive Long-Horizon Progress Modeling with Action-Aware Quantification**](https://arxiv.org/abs/2610.32776) | arXiv | 2026-10-23 | - |  |
 | [**Dream2Reward: Transition-Alignment Reward Models from Positive Demonstrations for Robotic Manipulation**](https://arxiv.org/abs/2608.18787) | arXiv | 2026-08-19 | - |  |
 | [**Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation**](https://arxiv.org/abs/2608.15680) | arXiv | 2026-08-16 | - |  |
@@ -315,6 +319,12 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**RobotDLSS: Sim-to-Real Rendering from Reference Images**](https://arxiv.org/abs/2612.14021) | arXiv | 2026-12-08 | ![Star](https://img.shields.io/github/stars/allenai/RobotDLSS?style=social&label=Star) [GitHub](https://github.com/allenai/RobotDLSS) |  |
+| [**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**](https://arxiv.org/abs/2612.01411) | arXiv | 2026-12-01 | [Project](https://griseo-cyber.github.io/DexUnity/) |  |
+| [**Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models**](https://arxiv.org/abs/2611.34288) | arXiv | 2026-11-25 | [Project](https://metaengine-world.github.io/RehearsalWorld/) |  |
+| [**Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures**](https://arxiv.org/abs/2611.33925) | arXiv | 2026-11-25 | ![Star](https://img.shields.io/github/stars/aim-uofa/WorldReforge?style=social&label=Star) [GitHub](https://github.com/aim-uofa/WorldReforge) |  |
+| [**Simulator-as-Proxy World Model for Robot Manipulation**](https://arxiv.org/abs/2611.32786) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/TingtingLiao/SimPWM?style=social&label=Star) [GitHub](https://github.com/TingtingLiao/SimPWM) |  |
+| [**Wrist-Camera Video Diffusion as Generalizable Robot Policies**](https://arxiv.org/abs/2611.31079) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/jerryliujy/wrist-video-policy?style=social&label=Star) [GitHub](https://github.com/jerryliujy/wrist-video-policy) |  |
 | [**ViewDreamer: A Robot World Model beyond Fixed Camera Setups**](https://arxiv.org/abs/2611.26981) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/MatchLab-Imperial/ViewDreamer?style=social&label=Star) [GitHub](https://github.com/MatchLab-Imperial/ViewDreamer) |  |
 | [**Inertial Video World Models**](https://arxiv.org/abs/2611.22314) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/YuanGao-YG/InertialWorld?style=social&label=Star) [GitHub](https://github.com/YuanGao-YG/InertialWorld) |  |
 | [**DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects**](https://arxiv.org/abs/2611.22001) | arXiv | 2026-11-16 | ![Star](https://img.shields.io/github/stars/amazon-far/dreamfar?style=social&label=Star) [GitHub](https://github.com/amazon-far/dreamfar) |  |

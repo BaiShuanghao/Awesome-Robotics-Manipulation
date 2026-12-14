@@ -90,6 +90,7 @@
 | [**Generalizing Robot Imitation Learning with Invariant Hidden Semi-Markov Models**](https://arxiv.org/abs/1811.07489) | WAFR 2018 | 2018-11-19 | - |  |
 | [**Towards Learning of Generic Skills for Robotic Manipulation**](https://www.dfki.de/fileadmin/user_upload/import/7056_131009_Towards_Learning_of_Generic_Skills_for_Robotic_Manipulation_KI_Metzen.pdf) | KI 2014 | 2013-12-03 | - |  |
 | _Behavior Cloning (BC) from Action_|
+| [**Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation**](https://arxiv.org/abs/2611.32797) | arXiv | 2026-11-24 | - | |
 | [**Progress Predicts Policy**](https://arxiv.org/abs/2611.22491) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/Colmar-zlicheng/PPP?style=social&label=Star) [GitHub](https://github.com/Colmar-zlicheng/PPP) | |
 | [**Conditional Optimal Transport and Triangular Maps for Imitation Learning**](https://arxiv.org/abs/2611.19815) | arXiv | 2026-11-15 | - | |
 | [**Tri-Manual Visuomotor Imitation Learning of Robot Policies**](https://arxiv.org/abs/2607.25731) | arXiv | 2026-07-28 | [Project](https://aus.bot/research/trimanpolicy/) | |
@@ -178,6 +179,7 @@
 | [**An Approach for Imitation Learning on Riemannian Manifolds**](https://ieeexplore.ieee.org/document/7829369) | RA-L 2017 | 2017-01-23 | - |  |
 | _In-Context IL_ |
 | [**Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models**](https://arxiv.org/abs/2612.11911) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/gulucaptain/RoboKata?style=social&label=Star) [GitHub](https://github.com/gulucaptain/RoboKata) |  |
+| [**JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation**](https://arxiv.org/abs/2611.30516) | arXiv | 2026-11-23 | - |  |
 | [**VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models**](https://arxiv.org/abs/2611.08698) | arXiv | 2026-11-05 | ![Star](https://img.shields.io/github/stars/ai4ce/VICTR?style=social&label=Star) [GitHub](https://github.com/ai4ce/VICTR) |  |
 | [**JEDI: Joint-Embedding Demonstration Compression for In-Context Imitation Learning**](https://arxiv.org/abs/2610.40356) | arXiv | 2026-10-29 | - |  |
 | [**ICI-VLA: In-Context Imitation with Spatiotemporally Aligned Demonstrations for Vision-Language-Action Models**](https://arxiv.org/abs/2609.07581) | arXiv | 2026-09-07 | - |  |
@@ -342,6 +344,7 @@
 | [**Contextual Latent-Movements Off-Policy Optimization for Robotic Manipulation Skills**](https://arxiv.org/abs/2010.13766) | ICRA 2021 | 2021-10-23 | ![Star](https://img.shields.io/github/stars/SamuelePolimi/lampo?style=social&label=Star) [GitHub](https://github.com/SamuelePolimi/lampo) |  |
 | [**QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation**](https://arxiv.org/abs/1806.10293) | CoRL 2018 | 2018-06-21 | ![Star](https://img.shields.io/github/stars/google-research/tensor2robot?style=social&label=Star) [GitHub](https://github.com/google-research/tensor2robot/tree/master/research/qtopt) |  |
 | _RL in Fine-Tuning_ |
+| [**ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement LearningL**](https://arxiv.org/abs/2611.32639) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/ReFocus-Robotics/ReFocus?style=social&label=Star) [GitHub](https://github.com/ReFocus-Robotics/ReFocus) |  |
 | [**GSBR: Geometric Support Behavior Regularization for Online RL**](https://arxiv.org/abs/2611.05295) | arXiv | 2026-11-03 | ![Star](https://img.shields.io/github/stars/charlesxu0124/gsbr?style=social&label=Star) [GitHub](https://github.com/charlesxu0124/gsbr) |  |
 | [**CIDER: Continual Interactive Distillation for Embodied Reinforcement Learning**](https://arxiv.org/abs/2608.21899) | arXiv | 2026-08-22 | - |  |
 | [**GAINS: Leveraging Inconsistent Human Intervention Signals in Reinforcement Learning**](https://arxiv.org/abs/2608.15707) | arXiv | 2026-08-16 | ![Star](https://img.shields.io/github/stars/nuomizai/HIL-RL?style=social&label=Star) [GitHub](https://github.com/nuomizai/HIL-RL) |  |
@@ -870,6 +873,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**FAR-1: a robotics-native omni-model**](https://arxiv.org/abs/2612.06623) | arXiv | 2026-12-03 | - | |
 | [**DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training**](https://arxiv.org/abs/2611.39651) | arXiv | 2026-11-29 | - | |
 | [**Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling**](https://arxiv.org/abs/2611.36219) | arXiv | 2026-11-26 | ![Star](https://img.shields.io/github/stars/Looped-WAM/Looped-WAM?style=social&label=Star) [GitHub](https://github.com/Looped-WAM/Looped-WAM) | |
 | [**LoopedWAM: Looped World Action Models for Elastic Inference**](https://arxiv.org/abs/2611.25595) | arXiv | 2026-11-19 | ![Star](https://img.shields.io/github/stars/anhdao69/LoopedWAM?style=social&label=Star) [GitHub](https://github.com/anhdao69/LoopedWAM) | |
@@ -1136,7 +1140,10 @@
 | Title | Venue | Date | Code |
 |:--------|:--------:|:--------:|:--------:|
 | _Latent Action_ |
+| [**A Generalist via Latent Act  ions for Real-World Robot Manipulation**](https://arxiv.org/abs/2612.18079) | arXiv | 2026-12-11 | - |
+| [**LAXE: Learning a Unified Latent Action Space across Embodiments**](https://arxiv.org/abs/2612.17745) | arXiv | 2026-12-10 | ![Star](https://img.shields.io/github/stars/facebookresearch/laxe?style=social&label=Star) [GitHub](https://github.com/facebookresearch/laxe) |
 | [**Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models**](https://arxiv.org/abs/2612.16972) | arXiv | 2026-12-10 | - |
+| [**Learning Latent Skills for Hierarchical World Models**](https://arxiv.org/abs/2612.16244) | arXiv | 2026-12-10 | [Project](https://latent-skills-hwm.github.io/) |
 | [**FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models**](https://arxiv.org/abs/2611.33635) | arXiv | 2026-11-25 | ![Star](https://img.shields.io/github/stars/FreshVLA/FreshVLA?style=social&label=Star) [GitHub](https://github.com/FreshVLA/FreshVLA) |
 | [**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**](https://arxiv.org/abs/2610.37666) | arXiv | 2026-10-27 | [Project](https://thinkworld-project.github.io/) |
 | [**World Action Learning via Interaction-Centric Spectral Latent Guidance**](https://arxiv.org/abs/2610.03607) | arXiv | 2026-10-02 | [Project](https://mikuz12.github.io/wing/) |
@@ -1189,6 +1196,7 @@
 | [**DiMaS: Distribution Matching for Steering Vision-Language-Action Models**](https://arxiv.org/abs/2607.14280) | arXiv | 2026-07-15 | ![Star](https://img.shields.io/github/stars/pegah-kh/dimas?style=social&label=Star) [GitHub](https://github.com/pegah-kh/dimas) |
 | [**Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance**](https://arxiv.org/abs/2509.02055) | ICLR 2026 | 2025-09-02 | ![Star](https://img.shields.io/github/stars/TeleHuman/Align-Then-Steer?style=social&label=Star) [GitHub](https://github.com/TeleHuman/Align-Then-Steer) |
 | _Latent World Modeling_ |
+| [**Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**](https://arxiv.org/abs/2612.06836) | arXiv | 2026-12-04 | - |
 | [**Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models**](https://arxiv.org/abs/2611.41351) | arXiv | 2026-11-30 | [Project](https://e2ewam.github.io/) |
 | [**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**](https://arxiv.org/abs/2610.18568) | arXiv | 2026-10-13 | ![Star](https://img.shields.io/github/stars/AutoLab-SAI-SJTU/WAVE-0?style=social&label=Star) [GitHub](https://github.com/AutoLab-SAI-SJTU/WAVE-0) |
 | [**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**](https://arxiv.org/abs/2610.18568) | arXiv | 2026-10-13 | ![Star](https://img.shields.io/github/stars/AutoLab-SAI-SJTU/WAVE-0?style=social&label=Star) [GitHub](https://github.com/AutoLab-SAI-SJTU/WAVE-0) |
@@ -1237,6 +1245,7 @@
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
 | [**UniWAVE: Unifying World as Video for Embodied Intelligence**](https://arxiv.org/abs/2612.11656) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/joshmiao/UniWAVE?style=social&label=Star) [GitHub](https://github.com/joshmiao/UniWAVE) | |
+| [**LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**](https://arxiv.org/abs/2612.10559) | arXiv | 2026-12-07 | - | |
 | [**ThinkWAM: Rethinking Latent Futures for Action Refinement**](https://arxiv.org/abs/2611.21258) | arXiv | 2026-11-16 | ![Star](https://img.shields.io/github/stars/HaoyunT/Thinkwam?style=social&label=Star) [GitHub](https://github.com/HaoyunT/Thinkwam) | |
 | [**MiniWAM: Learning Compact Future Targets for Efficient World-Action Modeling**](https://arxiv.org/abs/2610.12194) | arXiv | 2026-10-08 | [Project](https://j1dan.github.io/MiniWAM/) | |
 | [**UniWAM: Unified World-Action Model**](https://arxiv.org/abs/2610.02054) | arXiv | 2026-10-01 | ![Star](https://img.shields.io/github/stars/UniWAM/UniWAM?style=social&label=Star) [GitHub](https://github.com/UniWAM/UniWAM) | |
@@ -1265,7 +1274,7 @@
 | [**WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning**](https://arxiv.org/abs/2607.29613) | arXiv | 2026-07-31 | ![Star](https://img.shields.io/github/stars/sylvestf/WCM?style=social&label=Star) [GitHub](https://github.com/sylvestf/WCM) |  |
 | [**ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts**](https://arxiv.org/abs/2607.28993) | arXiv | 2026-07-30 | ![Star](https://img.shields.io/github/stars/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model?style=social&label=Star) [GitHub](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model) | |
 | [**QuantWAMs: Calibrating at the Right Granularity for World Action Models**](https://arxiv.org/abs/2607.28405) | arXiv | 2026-07-30 | - | |
-| [**ContactFlow: A video action conditioning that transfers across embodiments**](https://arxiv.org/abs/2607.26579) | arXiv | 2026-07-29 | - |  |
+| [**ContactFlow: A Video Action Conditioning that Transfers across Embodiments**](https://arxiv.org/abs/2607.26579) | arXiv | 2026-07-29 | ![Star](https://img.shields.io/github/stars/rpl-bonn/contactflow?style=social&label=Star) [GitHub](https://github.com/rpl-bonn/contactflow) |  |
 | [**LeapBot-WA: World-Anchor Action Models via Predictive Latent Alignments**](https://arxiv.org/abs/2607.23969) | arXiv | 2026-07-27 | ![Star](https://img.shields.io/github/stars/LeapWM/leapbot-wa?style=social&label=Star) [GitHub](https://github.com/LeapWM/leapbot-wa) |  |
 | [**GigaWorld-Policy-0.5: A Faster and Stronger WAM Empowered by AutoResearch**](https://arxiv.org/abs/2607.13960) | arXiv | 2026-07-15 | ![Star](https://img.shields.io/github/stars/open-gigaai/giga-world-policy?style=social&label=Star) [GitHub](https://github.com/open-gigaai/giga-world-policy) |  |
 | [**WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time**](https://arxiv.org/abs/2607.06988) | CoRL 2026 | 2026-07-08 | - |  |
@@ -1328,6 +1337,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**](https://arxiv.org/abs/2612.06090) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/Sage-PhysicalAI/SageVLA-A-series?style=social&label=Star) [GitHub](https://github.com/Sage-PhysicalAI/SageVLA-A-series) | |
 | [**DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space**](https://arxiv.org/abs/2611.41489) | arXiv | 2026-11-30 | [Project](https://davoodsz.github.io/DINO-WAM.github.io/) | |
 | [**iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction**](https://arxiv.org/abs/2611.33141) | arXiv | 2026-11-24 | [Project](https://vansh28kapoor.github.io/iwam.github.io/) | |
 | [**Z-sight: Unifying Vision-Language-Action and Latent World Modeling**](https://arxiv.org/abs/2611.24940) | arXiv | 2026-11-18 | [Project](https://junjieye.com/Z-sight/) | |
@@ -1421,6 +1431,7 @@
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics**](https://arxiv.org/abs/2612.09072) | arXiv | 2026-12-05 | [Project](https://huzican.github.io/GRIP-Project-Page/) |  |
+| [**PhysVAM: Physics-oriented Future Value Action Model for Dynamic Object Manipulation**](https://arxiv.org/abs/2611.26105) | arXiv | 2026-11-19 | [Project](https://metarobo.github.io/physvam.github.io/) |  |
 | [**LM-X: Explainable Vision--Language--Action Modeling via Progress, Event, and Uncertainty Prediction**](https://arxiv.org/abs/2608.25757) | arXiv | 2026-08-26 | - |  |
 | [**Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment**](https://arxiv.org/abs/2607.13429) | arXiv | 2026-07-15 | [Project](https://anchoralignvla.github.io/) |  |
 | [**Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision**](https://arxiv.org/abs/2606.30552) | arXiv | 2026-06-29 | ![Star](https://img.shields.io/github/stars/RUCKBReasoning/ZR-0?style=social&label=Star) [GitHub](https://github.com/RUCKBReasoning/ZR-0) |  |
@@ -1557,6 +1568,7 @@
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | _Hierarchical VLA_|
+| [**Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation**](https://arxiv.org/abs/2612.19032) | arXiv | 2026-12-11 | [Project](https://visual-thought-action-model.github.io/) |  |
 | [**Steer-S1: Scaling World-Action Models via Steerability Pretraining**](https://arxiv.org/abs/2612.15277) | arXiv | 2026-12-09 | ![Star](https://img.shields.io/github/stars/hanyangyu1021/Steer-S1?style=social&label=Star) [GitHub](https://github.com/hanyangyu1021/Steer-S1) |  |
 | [**τ<sub>0</sub>-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation**](https://arxiv.org/abs/2608.16885) | arXiv | 2026-08-17 | ![Star](https://img.shields.io/github/stars/sii-research/tau-0-vla?style=social&label=Star) [GitHub](https://github.com/sii-research/tau-0-vla) |  |
 | [**GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture**](https://arxiv.org/abs/2608.15875) | arXiv | 2026-08-16 | ![Star](https://img.shields.io/github/stars/open-gigaai/giga-brain-0?style=social&label=Star) [GitHub](https://github.com/open-gigaai/giga-brain-0) |  |
@@ -1628,6 +1640,7 @@
 | [**DeeR-VLA: Dynamic Inference of Multimodal Large Language Models for Efficient Robot Execution**](https://arxiv.org/abs/2411.02359) | NeurIPS 2024 | 2024-11-04 | ![Star](https://img.shields.io/github/stars/yueyang130/DeeR-VLA?style=social&label=Star) [GitHub](https://github.com/yueyang130/DeeR-VLA) |  |
 | _Draft Model_ |
 | [**SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding**](https://arxiv.org/abs/2612.05210) | arXiv | 2026-12-03 | - | |
+| [**TwoPass: Draft-Guided Few-Step Video Prediction for Robotic Manipulation**](https://arxiv.org/abs/2611.25553) | arXiv | 2026-11-19 | ![Star](https://img.shields.io/github/stars/PlantPotatoOnMoon/TwoPass?style=social&label=Star) [GitHub](https://github.com/PlantPotatoOnMoon/TwoPass) | |
 | _Model Quantization_ |
 | [**VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models**](https://arxiv.org/abs/2609.25376) | arXiv | 2026-09-21 | ![Star](https://img.shields.io/github/stars/jiuyixu25/VLAQuantBench?style=social&label=Star) [GitHub](https://github.com/jiuyixu25/VLAQuantBench) | |
 | [**Mix-QVLA: Task-Evidence-Aware Mixed-Precision Quantization of Vision-Language-Action Models**](https://arxiv.org/abs/2606.19565) | arXiv | 2026-06-17 | - | |
@@ -1657,6 +1670,7 @@
 | [**Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models**](https://arxiv.org/abs/2612.05733) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/adaptive-vla-reasoning/adaptive-vla-reasoning?style=social&label=Star) [GitHub](https://github.com/adaptive-vla-reasoning/adaptive-vla-reasoning) |  |
 | [**DriftWAM: Faster World-Action Models via Action-Aware Video Drifting**](https://arxiv.org/abs/2611.33797) | arXiv | 2026-11-25 | [Project](https://minyangli.github.io/driftwam-project-page/) |  |
 | [**LeanWAM: Learning Latent World Action Models from Frozen Video Models**](https://arxiv.org/abs/2611.31740) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/shaolonl-16/LeanWAM-code?style=social&label=Star) [GitHub](https://github.com/shaolonl-16/LeanWAM-code) |  |
+| [**HINT-WAM: Hindsight-Informed Training for World Action Models**](https://arxiv.org/abs/2611.24789) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/tuandattt/hintwam_code?style=social&label=Star) [GitHub](https://github.com/tuandattt/hintwam_code) |  |
 | [**Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching**](https://arxiv.org/abs/2611.22592) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/JIAlonglong/Anchored-Path-Matching?style=social&label=Star) [GitHub](https://github.com/JIAlonglong/Anchored-Path-Matching) |  |
 | [**1Step-WAM: Your World Action Model but Faster using 1-Step Action Generation**](https://arxiv.org/abs/2610.15625) | arXiv | 2026-10-11 | ![Star](https://img.shields.io/github/stars/changdong1687/1Step-WAM?style=social&label=Star) [GitHub](https://github.com/changdong1687/1Step-WAM) |  |
 | [**DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models**](https://arxiv.org/abs/2609.15570) | arXiv | 2026-09-14 | ![Star](https://img.shields.io/github/stars/LoveJu1y/DIDO-WAM?style=social&label=Star) [GitHub](https://github.com/LoveJu1y/DIDO-WAM) |  |
@@ -1711,6 +1725,7 @@
 | [**D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models**](https://arxiv.org/abs/2605.13276) | arXiv | 2026-05-13 | - |  |
 | [**VITA-VLA: Efficiently Teaching Vision-Language Models to Act via Action Expert Distillation**](https://arxiv.org/abs/2510.09607) | arXiv | 2025-10-10 | ![Star](https://img.shields.io/github/stars/Tencent/VITA?style=social&label=Star) [GitHub](https://github.com/Tencent/VITA/tree/VITA-VLA) |  |
 | _Inference Acceleration_ |
+| [**σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models**](https://arxiv.org/abs/2612.18007) | arXiv | 2026-12-11 | - | |
 | [**CliffStop: How many steps do WAMs need?**](https://arxiv.org/abs/2612.02072) | arXiv | 2026-12-01 | [Project](https://happen-fan.github.io/cliffstop/) | |
 | [**SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models**](https://arxiv.org/abs/2611.36361) | arXiv | 2026-11-26 | - | |
 | [**WAMotor: Accelerating World Action Models via Speculative Inference under Dual Nonuniform Denoising Dynamics**](https://arxiv.org/abs/2611.25413) | arXiv | 2026-11-19 | ![Star](https://img.shields.io/github/stars/Overdue-Lin/WAMotor?style=social&label=Star) [GitHub](https://github.com/Overdue-Lin/WAMotor) | |
@@ -1767,6 +1782,7 @@
 | [**Neuro-Symbolic Safety Guidance for Vision-Language-Action Models via Constrained Flow Matching**](https://arxiv.org/abs/2607.01378) | arXiv | 2026-07-01 | [Project](https://willenglish.tech/SafetyGuidedFlowMatching/) |  |
 | [**VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer**](https://arxiv.org/abs/2512.11891) | IROS 2026 | 2025-12-09 | ![Star](https://img.shields.io/github/stars/THU-RCSCT/vlsa-aegis?style=social&label=Star) [GitHub](https://github.com/THU-RCSCT/vlsa-aegis) |  |
 | _Failure Analysis & Recovery_ |
+| [**Visual State-Attention Stagnation for Detecting and Escaping VLA Failures**](https://arxiv.org/abs/2612.16143 | arXiv | 2026-12-10 | [Project](https://hyeonbeomchoi.github.io/projects/vsas/) |  |
 | [**Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training**](https://arxiv.org/abs/2612.13296) | arXiv | 2026-12-08 | [Project](https://adapreferencetree.github.io/) |  |
 | [**OopsieRecover: Learning Transferable VLA Corrections from Semantic Interventions**](https://arxiv.org/abs/2611.08462) | arXiv | 2026-11-05 | [Project](https://robin-lab.cs.utexas.edu/oopsierecover/) |  |
 | [**Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing**](https://arxiv.org/abs/2611.08425) | arXiv | 2026-11-05 | [Project](https://vla-tug.github.io/) |  |
@@ -1864,7 +1880,10 @@
 | [**HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies**](https://arxiv.org/abs/2512.05693) | arXiv | 2025-12-05 | ![Star](https://img.shields.io/github/stars/ZhiyingDu/HiMoE-VLA?style=social&label=Star) [GitHub](https://github.com/ZhiyingDu/HiMoE-VLA) |  |
 | [**Cross-Hand Latent Representation for Vision-Language-Action Models**](https://arxiv.org/abs/2603.10158) | CVPR 2026 | 2026-03-10 | ![Star](https://img.shields.io/github/stars/EmptyBlueBox/DexLatent?style=social&label=Star) [GitHub](https://github.com/EmptyBlueBox/DexLatent) | |
 | _Long-horizon/Memory_ |
+| [**WorldMemory: Unifying Recall and Prediction in World Action Models**](https://arxiv.org/abs/2612.18403) | arXiv | 2026-12-11 | ![Star](https://img.shields.io/github/stars/liujiahao2077/WorldMemory?style=social&label=Star) [GitHub](https://github.com/liujiahao2077/WorldMemory) | |
 | [**GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models**](https://arxiv.org/abs/2612.14078) | arXiv | 2026-12-08 | [Project](https://kumarmanas.github.io/GPS-VLA/) | |
+| [**Learning Task Completion: Unified Training for VLA and Egocentric Video**](https://arxiv.org/abs/2612.05789) | arXiv | 2026-12-03 | [Project](https://showlab.github.io/CREST/) | |
+| [**MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies**](https://arxiv.org/abs/2611.36715) | arXiv | 2026-11-26 | [Project](https://hongzefu.github.io/motionmem/) | |
 | [**Endogenous and Exogenous Memory for World Action Models**](https://arxiv.org/abs/2611.35690) | arXiv | 2026-11-26 | ![Star](https://img.shields.io/github/stars/PAWTeam-EAI/em-wam?style=social&label=Star) [GitHub](https://github.com/PAWTeam-EAI/em-wam) | |
 | [**M<sup>2</sup>-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models**](https://arxiv.org/abs/2611.33710) | arXiv | 2026-11-25 | - | |
 | [**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**](https://arxiv.org/abs/2610.28431) | arXiv | 2026-10-20 | [Project](https://isee-laboratory.github.io/TaskWAM/) | |
@@ -1972,10 +1991,14 @@
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior**](https://arxiv.org/abs/2612.16256) | arXiv | 2026-12-10 | [Project](https://lzrbit.github.io/GeoAlign-WAM/) | |
+| [**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**](https://arxiv.org/abs/2612.11628) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/blinleaf/SpaVLA?style=social&label=Star) [GitHub](https://github.com/blinleaf/SpaVLA) |  |
 | [**GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation**](https://arxiv.org/abs/2612.01342) | CoRL 2026 | 2026-12-01 | [Project](https://xyz1206.github.io/GSWAM/) | |
 | [**VLA<sup>3</sup>: Towards Native Spatial Super-Sensing in Vision Language Action Model**](https://arxiv.org/abs/2611.40705) | arXiv | 2026-11-30 | - | |
 | [**SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice**](https://arxiv.org/abs/2611.35609) | arXiv | 2026-11-26 | ![Star](https://img.shields.io/github/stars/RainyRobo/SeGo-WAM?style=social&label=Star) [GitHub](https://github.com/RainyRobo/SeGo-WAM) | |
+| [**Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers**](https://arxiv.org/abs/2611.34199) | arXiv | 2026-11-25 | - | |
 | [**Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation**](https://arxiv.org/abs/2611.30963) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/anson2333/ForesightForcing?style=social&label=Star) [GitHub](https://github.com/anson2333/ForesightForcing) | |
+| [**GenPA: Image Generators as Efficient Robot Policies**](https://arxiv.org/abs/2611.27446) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/deng-zian/GenPA?style=social&label=Star) [GitHub](https://github.com/deng-zian/GenPA) | |
+| [**TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation**](https://arxiv.org/abs/2611.23143) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/Livioni/TCP4D?style=social&label=Star) [GitHub](https://github.com/Livioni/TCP4D) | |
 | [**STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models**](https://arxiv.org/abs/2611.16589) | arXiv | 2026-11-12 | [Project](https://stvla.github.io/) | |
 | [**GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors**](https://arxiv.org/abs/2611.15659) | arXiv | 2026-11-11 | ![Star](https://img.shields.io/github/stars/Minakanmi-Yuki/GraSLA?style=social&label=Star) [GitHub](https://github.com/Minakanmi-Yuki/GraSLA) | |
 | [**DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight**](https://arxiv.org/abs/2611.11166) | arXiv | 2026-11-08 | [Project](https://dexforesight.github.io/) | |
@@ -2176,6 +2199,7 @@
 | [**SlipSense: Multimodal Tactile Learning for Low-Latency and Generalized Slip Detection**](https://arxiv.org/abs/2609.15910) | CoRL 2026 | 2026-09-14 | - |  |
 | [**Seq2Seq Imitation Learning for Tactile Feedback-based Manipulation**](https://arxiv.org/abs/2303.02646) | ICRA 2023 | 2023-03-05 | - | |
 | _TVA_ |
+| [**ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation**](https://arxiv.org/abs/2612.12760) | arXiv | 2026-12-08 | [Project](https://he-relier.github.io/ViTacDex/) |  |
 | [**FeelWorld: Visuo-Tactile World Model for Hierarchical Contact Prediction and Planning**](https://arxiv.org/abs/2607.24267) | arXiv | 2026-07-27 | - |  |
 | [**Representation-Aligned Tactile Grounding for Contact-Rich Robotic Manipulation**](https://arxiv.org/abs/2607.14609) | arXiv | 2026-07-16 | - |  |
 | [**Imagining the Sense of Touch: Touch-Informed Manipulation via Imagined Tactile Representations**](https://arxiv.org/abs/2607.01684) | arXiv | 2026-07-02 | ![Star](https://img.shields.io/github/stars/AdeeshDesai/TacImag?style=social&label=Star) [GitHub](https://github.com/AdeeshDesai/TacImag) |  |
@@ -2377,6 +2401,8 @@
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**Exploring Visual Representations for World-Action Models**](https://arxiv.org/abs/2612.12528) | arXiv | 2026-12-08 | ![Star](https://img.shields.io/github/stars/robbyant-research/VR4WAM?style=social&label=Star) [GitHub](https://github.com/robbyant-research/VR4WAM) | |
+| [**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**](https://arxiv.org/abs/2612.07985) | arXiv | 2026-12-04 | ![Star](https://img.shields.io/github/stars/cvg/stereovit?style=social&label=Star) [GitHub](https://github.com/cvg/stereovit) | |
+| [**HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation**](https://arxiv.org/abs/2611.30813) | arXiv | 2026-11-08 | ![Star](https://img.shields.io/github/stars/KolaKivy/HIVE-Bench?style=social&label=Star) [GitHub](https://github.com/KolaKivy/HIVE-Bench) | |
 | [**DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation**](https://arxiv.org/abs/2610.32330) | arXiv | 2026-10-23 | ![Star](https://img.shields.io/github/stars/zhucezhanghao12345-source/DynaSlots-Anonymous?style=social&label=Star) [GitHub](https://github.com/zhucezhanghao12345-source/DynaSlots-Anonymous) | |
 | [**RoboJEPA: Scaling Robotic Latent World Models**](https://arxiv.org/abs/2610.10515) | arXiv | 2026-10-07 | ![Star](https://img.shields.io/github/stars/facebookresearch/robo_jepa?style=social&label=Star) [GitHub](https://github.com/facebookresearch/robo_jepa) | |
 | [**DUET-DINO: Simultaneous Cross-View World Modeling for Latent Planning in Robot Manipulation**](https://arxiv.org/abs/2609.10506) | arXiv | 2026-09-09 | ![Star](https://img.shields.io/github/stars/nisarganc/DUET-DINO?style=social&label=Star) [GitHub](https://github.com/nisarganc/DUET-DINO) | |
@@ -2428,6 +2454,8 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation**](https://arxiv.org/abs/2611.30907) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/VinayMohan0409/DexLatentWorld?style=social&label=Star) [GitHub](https://github.com/VinayMohan0409/DexLatentWorld) | |
+| [**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**](https://arxiv.org/abs/2611.24836) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/robot-learning-freiburg/diwali?style=social&label=Star) [GitHub](https://github.com/robot-learning-freiburg/diwali) | |
 | [**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**](https://arxiv.org/abs/2612.16918) | arXiv | 2026-12-10 | ![Star](https://img.shields.io/github/stars/Weiyu0726/MiDiVLA?style=social&label=Star) [GitHub](https://github.com/Weiyu0726/MiDiVLA) | |
 | [**World Models as Native Latent Action Models**](https://arxiv.org/abs/2611.30898) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/PAWTeam-EAI/native-lam?style=social&label=Star) [GitHub](https://github.com/PAWTeam-EAI/native-lam) | |
 | [**EgoLAM: Learning Latent Actions from Hand and Head Motion**](https://arxiv.org/abs/2611.27290) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/Dzyy123/EgoLAM?style=social&label=Star) [GitHub](https://github.com/Dzyy123/EgoLAM) | |
@@ -2436,11 +2464,12 @@
 | [**GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos**](https://arxiv.org/abs/2609.17099) | arXiv | 2026-09-15 | - | |
 | [**MoMo: Dial Motion Mode in Robot Manipulation with Spatiotemporal Action Tokenization**](https://arxiv.org/abs/2607.26315) | arXiv | 2026-07-28 | - | |
 | [**ELA: End-to-End Latent Action Policy Learning from Video Demonstrations**](https://arxiv.org/abs/2611.05571) | CoRL 2026 | 2026-11-03 | [Project](https://end2end-latent-action.github.io/) | |
+| [**FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos**](https://arxiv.org/abs/2611.40406) | NeurIPS 2026 | 2026-11-30 | ![Star](https://img.shields.io/github/stars/Mo-ZheHan/FreeAct?style=social&label=Star) [GitHub](https://github.com/Mo-ZheHan/FreeAct) | |
 | [**Self-Supervised Multisensory Pretraining for Contact-Rich Robot Reinforcement Learning**](https://arxiv.org/abs/2511.14427) | RA-L 2026 | 2025-10-18 | - | |
 | [**StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation**](https://arxiv.org/abs/2510.05057) | arXiv | 2025-10-06 | ![Star](https://img.shields.io/github/stars/aim-uofa/StaMo?style=social&label=Star) [GitHub](https://github.com/aim-uofa/StaMo) | |
 | [**Latent Action Pretraining Through World Modeling**](https://arxiv.org/abs/2509.18428) | arXiv | 2025-09-22 | - | |
 | [**Latent Action Diffusion for Cross-Embodiment Manipulation**](https://arxiv.org/abs/2506.14608) | ICRA 2026 | 2025-06-17 | [Project](https://mimicrobotics.github.io/lad/) | |
-| [**CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning**](https://arxiv.org/abs/2505.17006) | 	CVPR 2026 | 2025-05-22 | ![Star](https://img.shields.io/github/stars/clamrobot/clam?style=social&label=Star) [GitHub](https://github.com/clamrobot/clam) | |
+| [**CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning**](https://arxiv.org/abs/2505.17006) | CVPR 2026 | 2025-05-22 | ![Star](https://img.shields.io/github/stars/clamrobot/clam?style=social&label=Star) [GitHub](https://github.com/clamrobot/clam) | |
 | [**FLARE: Robot Learning with Implicit World Modeling**](https://arxiv.org/abs/2505.15659) | CoRL 2025 | 2025-05-21 | [Project](https://research.nvidia.com/labs/gear/flare) | |
 | [**DreamGen: Unlocking Generalization in Robot Learning through Neural Trajectories**](https://arxiv.org/abs/2505.12705) | CoRL 2025 | 2025-05-19 | [Project](https://research.nvidia.com/labs/gear/dreamgen/) | |
 | [**CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations**](https://arxiv.org/abs/2505.04999) | IROS 2026 | 2025-05-08 | ![Star](https://img.shields.io/github/stars/clamrobot/clam?style=social&label=Star) [GitHub](https://github.com/clamrobot/clam) | |
@@ -2518,6 +2547,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**](https://arxiv.org/abs/2612.17766) | arXiv | 2026-12-10 | ![Star](https://img.shields.io/github/stars/zeeshank95/PACE-GRPO?style=social&label=Star) [GitHub](https://github.com/zeeshank95/PACE-GRPO) | |
 | [**hint<sup>2</sup>: Hierarchical World Models for Inference-Time Temporal Logic Guidance**](https://arxiv.org/abs/2608.13678) | arXiv | 2026-08-13 | [Project](https://anonymous-hint2.github.io/) | |
 | [**Mixture of Frames Policy: Multi-Frame Action Denoising for Bimanual Mobile Manipulation**](https://arxiv.org/abs/2607.11884) | arXiv | 2026-07-13 | ![Star](https://img.shields.io/github/stars/pointW/mofpo?style=social&label=Star) [GitHub](https://github.com/pointW/mofpo) | |
 | [**SegDiff: Segmented Trajectory Diffusion for Consistent and Adaptive Robot Manipulationn**](https://arxiv.org/abs/2607.11027) | arXiv | 2026-07-13 | - | |
@@ -2642,7 +2672,9 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands**](https://arxiv.org/abs/2612.14276) | arXiv | 2026-12-09 | [Project](https://jingliangli.com/TACT/) | |
 | [**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**](https://arxiv.org/abs/2611.35721) | arXiv | 2026-11-26 | [Project](https://ttuhamg.github.io/AngularFM/) | |
+| [**UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation**](https://arxiv.org/abs/2611.26103) | arXiv | 2026-11-19 | [Project](https://tutuliang904.github.io/UniVEP/) | |
 | [**TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation**](https://arxiv.org/abs/2610.36694) | arXiv | 2026-10-27 | ![Star](https://img.shields.io/github/stars/NTUMARS/TOPS?style=social&label=Star) [GitHub](https://github.com/NTUMARS/TOPS) | |
 | [**MOSS: Mode-Oriented Source Shaping for Robot Flow Matching Policies**](https://arxiv.org/abs/2610.22193) | arXiv | 2026-10-15 | [Project](https://mmmmazr.github.io/moss/) | |
 | [**Δ Flow Matching for Robot Foundation Models**](https://arxiv.org/abs/2610.15794) | arXiv | 2026-10-11 | ![Star](https://img.shields.io/github/stars/NTUMARS/delta-flow-matching?style=social&label=Star) [GitHub](https://github.com/NTUMARS/delta-flow-matching) | |
@@ -2752,6 +2784,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation**](https://arxiv.org/abs/2611.30363) | arXiv | 2026-11-23 | - |
 | [**From Video Frames to Robot Meta-Frames: A Unified Latent Interface for World Action Models**](https://arxiv.org/abs/2611.14365) | arXiv | 2026-11-10 | ![Star](https://img.shields.io/github/stars/showlab/MetaWAM?style=social&label=Star) [GitHub](https://github.com/showlab/MetaWAM) |
 | [**Frequency-Guided Action Diffusion via Sub-Frequency Manifold Traversal**](https://arxiv.org/abs/2605.27919) | arXiv | 2026-05-27 | ![Star](https://img.shields.io/github/stars/HenryWJL/fgo?style=social&label=Star) [GitHub](https://github.com/HenryWJL/fgo) |
 | [**ManipForce: Force-Guided Policy Learning with Frequency-Aware Representation for Contact-Rich Manipulation**](https://arxiv.org/abs/2509.19047) | ICRA 2026 | 2025-09-23 | [Project](https://sites.google.com/view/manipforce) |

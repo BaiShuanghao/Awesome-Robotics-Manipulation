@@ -137,6 +137,8 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**LOD-Grasp: Language-Aligned Diffusion with Part-Orientation Conditioning for Task-Oriented Grasping**](https://arxiv.org/abs/2612.13117) | AAAI 2027 | 2026-12-08 | ![Star](https://img.shields.io/github/stars/NKRobotLab/LOD-Grasp?style=social&label=Star) [GitHub](https://github.com/NKRobotLab/LOD-Grasp) | |
+| [**LAGR: Language-Aware Grasp Re-Ranking for Task Oriented Grasping**](https://arxiv.org/abs/2611.23858) | arXiv | 2026-11-18 | - | |
 | [**Beyond the Current Scene: Event-Referential Grasping with Active View Selection**](https://arxiv.org/abs/2609.39375) | arXiv | 2026-09-30 | ![Star](https://img.shields.io/github/stars/SNU-VGILab/BeyondCSe?style=social&label=Star) [GitHub](https://github.com/SNU-VGILab/BeyondCSe) | |
 | [**SeededGrasp: Language-Guided Grasping in Complex Scenes with Multiple Embodiments**](https://arxiv.org/abs/2607.20207) | arXiv | 2026-07-22 | ![Star](https://img.shields.io/github/stars/uoft-isl/SeededGrasp?style=social&label=Star) [GitHub](https://github.com/uoft-isl/SeededGrasp) | |
 | [**AdaClearGrasp: Learning Adaptive Clearing for Zero-Shot Robust Dexterous Grasping in Densely Cluttered Environments**](https://arxiv.org/abs/2603.10616) | arXiv | 2026-03-11 | ![Star](https://img.shields.io/github/stars/NJU-R-L-Group-Embodied-Lab/AdaClearGrasp?style=social&label=Star) [GitHub](https://github.com/NJU-R-L-Group-Embodied-Lab/AdaClearGrasp) | |
@@ -322,6 +324,7 @@
 | [**CaRoBio: 3D Cable Routing with a Bio-inspired Gripper Fingernail**](https://arxiv.org/abs/2508.09558) | arXiv | 2025-08-13 | - |
 | [**DexWrist: A Robotic Wrist for Constrained and Dynamic Manipulation**](https://arxiv.org/abs/2507.01008) | RA-L 2026 | 2025-07-01 | [Project](https://dexwrist.csail.mit.edu/) |  |
 | _Non-Learning Control_ |
+| [**Efficient Transport-Driven Dynamic Safety Fields for Predictive Control**](https://arxiv.org/abs/2611.40638) | arXiv | 2026-11-30 | - |
 | [**Planning along Differentiable Charts of Constraint Manifolds with General-Purpose IK Solvers**](https://arxiv.org/abs/2609.10905) | arXiv | 2026-09-09 | ![Star](https://img.shields.io/github/stars/cohnt/constraint-manifold-charts-ift?style=social&label=Star) [GitHub](https://github.com/cohnt/constraint-manifold-charts-ift) |
 | [**Coordinated Motion Planning for Multi-Arm Systems via Iterative LQ Games**](https://arxiv.org/abs/2608.27726) | arXiv | 2026-08-27 | - |
 | [**PRISM: Projection-Integrated Sampling-Based MPC with Bayesian Cost Tuning for Bimanual Manipulation**](https://arxiv.org/abs/2608.25666) | arXiv | 2026-08-26 | ![Star](https://img.shields.io/github/stars/AKS-Lab-Univertsity-of-Tartu/bimanual_manipulation?style=social&label=Star) [GitHub](https://github.com/AKS-Lab-Univertsity-of-Tartu/bimanual_manipulation) |
@@ -378,6 +381,7 @@
 | [**AnyTeleop: A General Vision-Based Dexterous Robot Arm-Hand Teleoperation System**](https://arxiv.org/abs/2307.04577) | RSS 2023 | 2023-07-10 | [Project](https://yzqin.github.io/anyteleop/)  | |
 | [**The Hannes Hand Prosthesis Replicates the Key Biological Properties of the Human Hand**](https://www.science.org/doi/abs/10.1126/scirobotics.abb0467) | SR 2020 | 2020-09-30 | - |
 | _Non-Learning and Model-based Control_ |
+| [**DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering**](https://arxiv.org/abs/2612.17331) | arXiv | 2026-12-10 | [Project](https://clintonenwerem.com/dexreach/) |
 | [**Primitive-Informed Sampling-Based MPC for Multi-Fingered Dexterous Manipulation**](https://arxiv.org/abs/2609.14868) | arXiv | 2026-09-14 | [Project](https://primitive-informed-mpc.github.io/) |
 | [**Tracing Energy Flow: Learning Tactile-based Grasping Force Control to Prevent Slippage in Dynamic Object Interaction**](https://arxiv.org/abs/2512.21043) | RA-L 2026 | 2025-12-24 | - |
 | [**SPIDER: Scalable Physics-Informed Dexterous Retargeting**](https://arxiv.org/abs/2511.09484) | arXiv | 2025-11-12 | ![Star](https://img.shields.io/github/stars/jc-bao/spider?style=social&label=Star) [GitHub](https://github.com/jc-bao/spider) |
@@ -448,6 +452,7 @@
 | [**REBOOT: Reuse Data for Bootstrapping Efficient Real-World Dexterous Manipulation**](https://arxiv.org/abs/2309.03322) | CoRL 2023 | 2023-09-06 | [Project](https://sites.google.com/view/reboot-dexterous) |
 | [**Dexterous Imitation Made Easy: A Learning-Based Framework for Efficient Dexterous Manipulation**](https://arxiv.org/abs/2203.13251) | ICRA 2023 | 2023-03-24 | ![Star](https://img.shields.io/github/stars/NYU-robot-learning/DIME-Models?style=social&label=Star) [GitHub](https://github.com/NYU-robot-learning/DIME-Models) |
 | _VLA_ |
+| [**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**](https://arxiv.org/abs/2612.12606) | arXiv | 2026-12-08 | - |
 | [**Towards High-DoF Dexterous Manipulation through VLA Post-Training**](https://arxiv.org/abs/2609.19666) | arXiv | 2026-09-17 | - |
 | [**BORA: Bridging Offline Reinforcement Learning and Online Residual Adaptation for Real-World Dexterous VLA Models**](https://arxiv.org/abs/2605.30226) | arXiv | 2026-05-28 | [Project](https://chenzhongxi-sjtu.github.io/BORA/bora_results.html) |
 | [**Grounding Sim-to-Real Generalization in Dexterous Manipulation: An Empirical Study with Vision-Language-Action Models**](https://arxiv.org/abs/2603.22876) | arXiv | 2026-03-24 | - |
@@ -789,6 +794,7 @@
 | [**Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids**](https://arxiv.org/abs/2502.20396) | CoRL 2025 | 2025-02-27 | [Project](https://toruowo.github.io/recipe/) | |
 | [**Hierarchical Planning and Control for Box Loco-Manipulation**](https://arxiv.org/abs/2306.09532) | PACMCGIT 2023 | 2023-06-15 | ![Star](https://img.shields.io/github/stars/ZhaomingXie/box_manipulation_release?style=social&label=Star) [GitHub](https://github.com/ZhaomingXie/box_manipulation_release) | |
 | _IL_ |
+| [**Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration**](https://arxiv.org/abs/2612.18396) | arXiv | 2026-12-11 | [Project](https://shengyin1224.github.io/sigma0-humanoid/) | |
 | [**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**](https://arxiv.org/abs/2611.22713) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/ErvinZzz/Body-Schema-Policy?style=social&label=Star) [GitHub](https://github.com/ErvinZzz/Body-Schema-Policy) | |
 | [**Learning Force-Reactive Humanoid Loco-Manipulation**](https://arxiv.org/abs/2610.35862) | arXiv | 2026-10-26 | [Project](https://louis-leee.github.io/FLoRe/) | |
 | [**MOTIO: Agentic Skill Engineering for Reality-Grounded Humanoid Loco-Manipulation**](https://arxiv.org/abs/2610.33446) | arXiv | 2026-10-24 | [Project](https://iiiiqiiii.github.io/motio/) | |

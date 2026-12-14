@@ -355,8 +355,14 @@ For learning-based action modeling, we further organize existing methods into th
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
 | [**PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models**](https://arxiv.org/abs/2612.11964) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/UARK-AICV/PhysQuant?style=social&label=Star) [GitHub](https://github.com/UARK-AICV/PhysQuant) | |
+| [**LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation**](https://arxiv.org/abs/2612.02179) | arXiv | 2026-12-01 | - | |
+| [**LumiBench: Benchmarking Illumination Robustness in Robotic Manipulation Policies**](https://arxiv.org/abs/2612.01180) | arXiv | 2026-12-01 | - | |
+| [**Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation**](https://arxiv.org/abs/2611.34538) | arXiv | 2026-11-25 | [Project](https://dtu-bench.github.io/) | |
+| [**Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence**](https://arxiv.org/abs/2611.32233) | arXiv | 2026-11-24 | - | |
 | [**Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies**](https://arxiv.org/abs/2611.33010) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/iPPLab/robodojo-mirror?style=social&label=Star) [GitHub](https://github.com/iPPLab/robodojo-mirror) | |
 | [**SWEEP-Bench: Do Embodied Policies Act on the Speed They See?**](https://arxiv.org/abs/2611.30637) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/Damin3927/SWEEP-Bench?style=social&label=Star) [GitHub](https://github.com/Damin3927/SWEEP-Bench) | |
+| [**RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation**](https://arxiv.org/abs/2611.30555) | arXiv | 2026-11-23 | - | |
+| [**ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation**](https://arxiv.org/abs/2611.27305) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/USTC-AIR-Lab/ManiScope?style=social&label=Star) [GitHub](https://github.com/USTC-AIR-Lab/ManiScope) | |
 | [**RoboDyna: A Benchmark for Evaluating Robotic Manipulation under Physically Grounded Dynamics**](https://arxiv.org/abs/2611.26969) | NeurIPSW 2026 | 2026-11-20 | ![Star](https://img.shields.io/github/stars/renshaojie233/LIBERO-Dynamic?style=social&label=Star) [GitHub](https://github.com/robodyna/robodyna) | |
 | [**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**](https://arxiv.org/abs/2611.26565) | arXiv | 2026-11-19 | ![Star](https://img.shields.io/github/stars/voanhhao3830/PhyDEX?style=social&label=Star) [GitHub](https://github.com/voanhhao3830/PhyDEX) | |
 | [**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**](https://arxiv.org/abs/2611.26444) | arXiv | 2026-11-19 | - | |
@@ -396,6 +402,7 @@ For learning-based action modeling, we further organize existing methods into th
 | [**PhysicalHarm: Safety Testing of Foundation Models for Robotics**](https://arxiv.org/abs/2612.10080) | arXiv | 2026-12-06 | [Project](https://physicalharm.pages.dev/) |
 | [**When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models**](https://arxiv.org/abs/2612.01192) | arXiv | 2026-12-01 | - |
 | [**FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers**](https://arxiv.org/abs/2611.33769) | arXiv | 2026-11-25 | ![Star](https://img.shields.io/github/stars/yujieyan81/failpoint-x?style=social&label=Star) [GitHub](https://github.com/yujieyan81/failpoint-x) |
+| [**RoboPRO: A Perturbation-Resilient and Obstacle-Aware Benchmark for Robotic Manipulation**](https://arxiv.org/abs/2611.26971) | arXiv | 2026-11-20 | ![Star](https://img.shields.io/github/stars/robopro-bench/RoboPRO?style=social&label=Star) [GitHub](https://github.com/robopro-bench/RoboPRO) |
 | [**LEASH: Stay Safe in Agentic Robotics**](https://arxiv.org/abs/2611.14115) | arXiv | 2026-11-10 | ![Star](https://img.shields.io/github/stars/zhuqinfeng1999/LEASH?style=social&label=Star) [GitHub](https://github.com/zhuqinfeng1999/LEASH) |
 | [**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**](https://arxiv.org/abs/2610.02802) | arXiv | 2026-10-02 | - |
 | [**ConflictVLA-Bench: Benchmarking Behavioral Responses of Vision-Language-Action Models to Premise Conflicts**](https://arxiv.org/abs/2609.31792) | arXiv | 2026-09-25 | - |
@@ -448,6 +455,7 @@ For learning-based action modeling, we further organize existing methods into th
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation**](https://arxiv.org/abs/2611.00455) | arXiv | 2026-10-30 | ![Star](https://img.shields.io/github/stars/Tacmind-Bench/TacMind?style=social&label=Star) [GitHub](https://github.com/Tacmind-Bench/TacMind) | |
+| [**ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation**](https://arxiv.org/abs/2611.32476) | arXiv | 2026-10-24 | - | |
 | [**ForceBench: Benchmarking Force Integration for Robotic Manipulation**](https://arxiv.org/abs/2610.19604) | arXiv | 2026-10-14 | [Project](https://forcebench-platform.github.io/) | |
 | [**OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework**](https://arxiv.org/abs/2610.10384) | arXiv | 2026-10-07 | ![Star](https://img.shields.io/github/stars/FVL-Repo/OpenViTac?style=social&label=Star) [GitHub](https://github.com/FVL-Repo/OpenViTac) | |
 | [**UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking**](https://arxiv.org/abs/2602.10093) | CoRL 2026 | 2026-02-10 | ![Star](https://img.shields.io/github/stars/univtac/UniVTAC?style=social&label=Star) [GitHub](https://github.com/univtac/UniVTAC) | |
@@ -455,6 +463,15 @@ For learning-based action modeling, we further organize existing methods into th
 | [**TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Manipulation**](https://arxiv.org/abs/2505.16289) | ACM MMW 2025 | 2025-05-22 | - | |
 | [**TacSL: A Library for Visuotactile Sensor Simulation and Learning**](https://arxiv.org/abs/2408.06506) | T-RO 2025 | 2024-08-12 | ![Star](https://img.shields.io/github/stars/isaac-sim/IsaacGymEnvs?style=social&label=Star) [GitHub](https://github.com/isaac-sim/IsaacGymEnvs/blob/tacsl/isaacgymenvs/tacsl_sensors/install/tacsl_setup.md) | |
 | [**Efficient Tactile Simulation with Differentiability for Robotic Manipulation**](https://openreview.net/pdf?id=6BIffCl6gsM) | CoRL 2022 | 2022-09-10 | ![Star](https://img.shields.io/github/stars/eanswer/TactileSimulation?style=social&label=Star) [GitHub](https://github.com/eanswer/TactileSimulation) | |
+
+<p align="right">(<a href="#table-of-contents">back to top</a>)</p>
+
+### Basic Manipulation with Collaboration
+<!-- |  Title  |   Venue  |   Date   |   Code   |   Notes  |
+|:--------|:--------:|:--------:|:--------:|:--------:| -->
+|  Title  |   Venue  |   Date   |   Code   | 
+|:--------|:--------:|:--------:|:--------:|
+| [**MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation**](https://arxiv.org/abs/2611.32803) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/showlab/MRBench?style=social&label=Star) [GitHub](https://github.com/showlab/MRBench) | |
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
@@ -478,6 +495,7 @@ For learning-based action modeling, we further organize existing methods into th
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding**](https://arxiv.org/abs/2611.01190) | arXiv | 2026-11-31 | [Project](https://clothdojo.github.io/) |
+| [**RFW-S: Everyday Deformable Objects with Independent Simulation Verification**](https://arxiv.org/abs/2611.23056) | arXiv | 2026-11-17 | ![Star](https://img.shields.io/github/stars/RoboFlywheel-com/RoboFlywheel-Soft?style=social&label=Star) [GitHub](https://github.com/RoboFlywheel-com/RoboFlywheel-Soft) |
 | [**DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation**](https://arxiv.org/abs/2609.18620) | arXiv | 2026-09-16 | [Project](https://can-lee.github.io/deformsmith-web/) |
 | [**FolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects**](https://arxiv.org/abs/2609.10243) | arXiv | 2026-08-14 | [Project](https://ai.midea.com/#/fold-challenge) |
 | [**SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects**](https://arxiv.org/abs/2607.04234) | ECCVW 2026 | 2026-07-05 | ![Star](https://img.shields.io/github/stars/TuojingAI/SoftVTBench?style=social&label=Star) [GitHub](https://github.com/TuojingAI/SoftVTBench) |
@@ -499,6 +517,7 @@ For learning-based action modeling, we further organize existing methods into th
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
 | [**Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action**](https://arxiv.org/abs/2611.33137) | arXiv | 2026-11-24 | [Project](https://liu115.github.io/physicl-scenes/) | |
+| [**PAIR: Bringing Household Robots into the Smart Home**](https://arxiv.org/abs/2611.23070) | arXiv | 2026-11-17 | - | |
 | [**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**](https://arxiv.org/abs/2602.05233) | ECCV 2026 | 2026-02-05 | [Project](https://dexhand.github.io/MobileManiBench_Website/) | |
 | [**RoboBenchMart: Benchmarking Robots in Retail Environment**](https://arxiv.org/abs/2511.10276) | arXiv | 2025-11-13 | ![Star](https://img.shields.io/github/stars/emb-ai/RoboBenchMart?style=social&label=Star) [GitHub](https://github.com/emb-ai/RoboBenchMart) | |
 | [**RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots**](https://arxiv.org/abs/2603.04356) | ICLR 2026 | 2026-03-04 | - |
@@ -625,6 +644,7 @@ For learning-based action modeling, we further organize existing methods into th
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
 | [**RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution**](https://arxiv.org/abs/2612.05133) | arXiv | 2026-12-03 | - | |
+| [**HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions**](https://arxiv.org/abs/2612.05026) | arXiv | 2026-12-03 | ![Star](https://img.shields.io/github/stars/scholarchoi-yjchoi/HuGEM?style=social&label=Star) [GitHub](https://github.com/scholarchoi-yjchoi/HuGEM) | |
 | [**AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training**](https://arxiv.org/abs/2611.40310) | arXiv | 2026-11-30 | [Project](https://research.airoa.io/publications/moma/) | |
 | [**TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation**](https://arxiv.org/abs/2610.20320) | arXiv | 2026-10-14 | ![Star](https://img.shields.io/github/stars/daimon-robotics/TacClaw-Infinity?style=social&label=Star) [GitHub](https://github.com/daimon-robotics/TacClaw-Infinity) | |
 | [**FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation**](https://arxiv.org/abs/2609.36416) | arXiv | 2026-09-29 | ![Star](https://img.shields.io/github/stars/huggingface/lerobot?style=social&label=Star) [GitHub](https://github.com/huggingface/lerobot) | |
@@ -669,6 +689,8 @@ For learning-based action modeling, we further organize existing methods into th
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
 | [**Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models**](https://arxiv.org/abs/2612.09378) | arXiv | 2026-12-06 | [Project](https://robo3dsg.github.io/) | |
+| [**What Transfers to Action: Linking VLM Capabilities to VLA Performance**](https://arxiv.org/abs/2612.05699) | arXiv | 2026-12-03 | [Dataset](https://huggingface.co/VLM-VLA/VLM-VLA) | |
+| [**RoboTrack: Point Tracking for Real-World Robotic Manipulation**](https://arxiv.org/abs/2611.35306) | arXiv | 2026-11-25 | ![Star](https://img.shields.io/github/stars/allenai/robotrack?style=social&label=Star) [GitHub](https://github.com/allenai/robotrack) | |
 | [**GeoMind: A Benchmark for Spatial Understanding in Robotic Manipulation**](https://arxiv.org/abs/2611.12175) | arXiv | 2026-11-09 | ![Star](https://img.shields.io/github/stars/Notfound-JH/GEOMIND-benchmark?style=social&label=Star) [GitHub](https://github.com/Notfound-JH/GEOMIND-benchmark) | |
 | [**ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset**](https://arxiv.org/abs/2611.11085) | arXiv | 2026-11-08 | [Project](https://nus-lins-lab.github.io/ObjectWorld/) | |
 | [**EgoContact: Evaluating Physical Intelligence with Egocentric Video**](https://arxiv.org/abs/2610.39167) | arXiv | 2026-10-29 | [Project](https://egocontact.github.io/) | |
