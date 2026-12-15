@@ -370,7 +370,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
-| [**JEV-WAM: In-Context Learning from Human Ego Demonstrations**](https://arxiv.org/abs/2612.09104) | arXiv | 2026-12-05 | ![Star](https://img.shields.io/github/stars/primorLee/JEV-WAM?style=social&label=Star) [GitHub](https://github.com/primorLee/JEV-WAM) | |
+| [**JEV-WAM: In-Context Learning from Human Ego Demonstrations**](https://arxiv.org/abs/2612.09104) | arXiv | 2026-12-05 | [Project](https://primorlee.github.io/JEV-WAM/) ![Star](https://img.shields.io/github/stars/primorLee/JEV-WAM?style=social&label=Star) [GitHub](https://github.com/primorLee/JEV-WAM) | |
 | [**RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation**](https://arxiv.org/abs/2611.32256) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/robodemo-2027/RoboDemo?style=social&label=Star) [GitHub](https://github.com/robodemo-2027/RoboDemo) | |
 | [**F<sup>3</sup>: What Makes Good Experience in World-Action Models?**](https://arxiv.org/abs/2611.24708) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/RSIScience/F-3?style=social&label=Star) [GitHub](https://github.com/RSIScience/F-3) | |
 | [**RARA: Robust Policy Fine-Tuning through Retrieval-Anchored Representation Alignment for Robotic Manipulation**](https://arxiv.org/abs/2610.13578) | arXiv | 2026-10-09 | ![Star](https://img.shields.io/github/stars/Shua-Kang/RARA?style=social&label=Star) [GitHub](https://github.com/Shua-Kang/RARA) | |
