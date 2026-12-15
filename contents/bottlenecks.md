@@ -370,6 +370,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens**](https://arxiv.org/abs/2612.21000) | arXiv | 2026-12-13 | [Project](https://primorlee.github.io/I-WAM/) ![Star](https://img.shields.io/github/stars/primorLee/I-WAM?style=social&label=Star) [GitHub](https://github.com/primorLee/I-WAM) | |
 | [**JEV-WAM: In-Context Learning from Human Ego Demonstrations**](https://arxiv.org/abs/2612.09104) | arXiv | 2026-12-05 | [Project](https://primorlee.github.io/JEV-WAM/) ![Star](https://img.shields.io/github/stars/primorLee/JEV-WAM?style=social&label=Star) [GitHub](https://github.com/primorLee/JEV-WAM) | |
 | [**RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation**](https://arxiv.org/abs/2611.32256) | arXiv | 2026-11-24 | ![Star](https://img.shields.io/github/stars/robodemo-2027/RoboDemo?style=social&label=Star) [GitHub](https://github.com/robodemo-2027/RoboDemo) | |
 | [**F<sup>3</sup>: What Makes Good Experience in World-Action Models?**](https://arxiv.org/abs/2611.24708) | arXiv | 2026-11-18 | ![Star](https://img.shields.io/github/stars/RSIScience/F-3?style=social&label=Star) [GitHub](https://github.com/RSIScience/F-3) | |
