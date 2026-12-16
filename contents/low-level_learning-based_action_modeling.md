@@ -1244,6 +1244,7 @@
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**WM4VLA: Real-Time VLAs with World Model Foresight**](https://arxiv.org/abs/2612.17132) | AAAI 2027 | 2026-12-10 | [Project](https://wm4vla.github.io/) ![Star](https://img.shields.io/github/stars/ky-ji/WM4VLA?style=social&label=Star) [GitHub](https://github.com/ky-ji/WM4VLA) | |
 | [**UniWAVE: Unifying World as Video for Embodied Intelligence**](https://arxiv.org/abs/2612.11656) | arXiv | 2026-12-07 | ![Star](https://img.shields.io/github/stars/joshmiao/UniWAVE?style=social&label=Star) [GitHub](https://github.com/joshmiao/UniWAVE) | |
 | [**LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**](https://arxiv.org/abs/2612.10559) | arXiv | 2026-12-07 | - | |
 | [**ThinkWAM: Rethinking Latent Futures for Action Refinement**](https://arxiv.org/abs/2611.21258) | arXiv | 2026-11-16 | ![Star](https://img.shields.io/github/stars/HaoyunT/Thinkwam?style=social&label=Star) [GitHub](https://github.com/HaoyunT/Thinkwam) | |
@@ -2555,12 +2556,14 @@
 | [**Training and Evaluating Diffusion Policies with Long Context Lengths**](https://arxiv.org/abs/2606.16447) | arXiv | 2026-06-15 | [Project](https://dp-with-long-context.github.io/) | |
 | [**Ambient Diffusion Policy: Imitation Learning from Suboptimal Data in Robotics**](https://arxiv.org/abs/2606.12365) | arXiv | 2026-06-10 | [Project](https://ambient-diffusion-policy.github.io/) | |
 | [**DSSP: Diffusion State Space Policy with Full-History Encoding**](https://arxiv.org/abs/2605.14598) | arXiv | 2026-05-14 | - | |
+| [**Test-time Sparsity for Extreme Fast Action Diffusion**](https://arxiv.org/abs/2605.13316) | CVPR 2026 | 2026-05-13 | ![Star](https://img.shields.io/github/stars/ky-ji/Test-time-Sparsity?style=social&label=Star) [GitHub](https://github.com/ky-ji/Test-time-Sparsity) | |
 | [**Guided Streaming Stochastic Interpolant Policy**](https://arxiv.org/abs/2605.10051) | RSS 2026 | 2026-05-11 | - | |
 | [**You've Got a Golden Ticket: Improving Generative Robot Policies With A Single Noise Vector**](https://arxiv.org/abs/2603.15757) | arXiv | 2026-03-16 | ![Star](https://img.shields.io/github/stars/bdaiinstitute/lottery_tickets?style=social&label=Star) [GitHub](https://github.com/bdaiinstitute/lottery_tickets) | |
 | [**SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation**](https://arxiv.org/abs/2603.05117) | arXiv | 2026-03-05 | ![Star](https://img.shields.io/github/stars/Youqiang-Gui/SeedPolicy?style=social&label=Star) [GitHub](https://github.com/Youqiang-Gui/SeedPolicy) | |
 | [**Closed-Loop Action Chunks with Dynamic Corrections for Training-Free Diffusion Policy**](https://arxiv.org/abs/2603.01953) | ICRA 2026 | 2026-03-02 | ![Star](https://img.shields.io/github/stars/wupengyuan/dcdp?style=social&label=Star) [GitHub](https://github.com/wupengyuan/dcdp) | |
 | [**Semantically Structured Mixture-of-Experts for Compositional Robotic Manipulation**](https://arxiv.org/abs/2605.23477) | RSS 2026 | 2026-05-22 | [Project](https://deng-cy20.github.io/SMoDP/) | |
 | [**Sample-Efficient Diffusion-based Reinforcement Learning with Critic Guidance**](https://arxiv.org/abs/2605.30056) | ICML 2026 | 2026-05-28 | ![Star](https://img.shields.io/github/stars/wadx2019/cgpo?style=social&label=Star) [GitHub](https://github.com/wadx2019/cgpo) | |
+| [**Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning**](https://arxiv.org/abs/2601.12894) | ICML 2026 | 2026-01-19 | [Project](https://sparse-actiongen.github.io/) ![Star](https://img.shields.io/github/stars/ky-ji/SAG?style=social&label=Star) [GitHub](https://github.com/ky-ji/SAG) | |
 | [**Skill-Aware Diffusion for Generalizable Robotic Manipulation**](https://arxiv.org/abs/2601.11266) | TASE 2026 | 2026-01-16 | [Project](https://sites.google.com/view/sa-diff/) | |
 | [**Delay-Aware Diffusion Policy: Bridging the Observation-Execution Gap in Dynamic Tasks**](https://arxiv.org/abs/2512.07697) | arXiv | 2025-12-08 | [Project](https://dadpicra2026.github.io/) | |
 | [**Video2Act: A Dual-System Video Diffusion Policy with Robotic Spatio-Motional Modeling**](https://arxiv.org/abs/2512.03044) | arXiv | 2025-12-02 | ![Star](https://img.shields.io/github/stars/jiayueru/Video2Act?style=social&label=Star) [GitHub](https://github.com/jiayueru/Video2Act) | |
