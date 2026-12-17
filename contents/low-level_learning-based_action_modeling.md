@@ -1647,7 +1647,7 @@
 | [**ActQuant: Sub-4-bit Action-Guided Quantization for Vision-Language-Action Models**](https://arxiv.org/abs/2605.24011) | arXiv | 2026-05-19 | ![Star](https://img.shields.io/github/stars/arashakb/ActQuant?style=social&label=Star) [GitHub](https://github.com/arashakb/ActQuant) | |
 | [**DA-PTQ: Drift-Aware Post-Training Quantization for Efficient Vision-Language-Action Models**](https://arxiv.org/abs/2604.11572) | arXiv | 2026-04-13 | - | |
 | [**Device-Conditioned Neural Architecture Search for Efficient Robotic Manipulation**](https://arxiv.org/abs/2604.10170) | arXiv | 2026-04-11 | - | |
-| [**DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models**](https://arxiv.org/abs/2603.07904) | arXiv | 2026-03-09 | - | |
+| [**DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness**](https://arxiv.org/abs/2603.07904) | arXiv | 2026-03-09 | ![Star](https://img.shields.io/github/stars/zhengzihaoPKU/DyQ-VLA?style=social&label=Star) [GitHub](https://github.com/zhengzihaoPKU/DyQ-VLA) | |
 | [**HBVLA: Pushing 1-Bit Post-Training Quantization for Vision-Language-Action Models**](https://arxiv.org/abs/2602.13710) | arXiv | 2026-02-14 | - | |
 | [**Quantization-Aware Imitation-Learning for Resource-Efficient Robotic Control**](https://arxiv.org/abs/2412.01034) | arXiv | 2024-12-02 | - | |
 | [**QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models**](https://arxiv.org/abs/2602.20309) | CVPR 2026 | 2026-02-23 | [Project](https://quantvla.github.io/) | |
