@@ -439,6 +439,7 @@ For learning-based action modeling, we further organize existing methods into th
 |:--------|:--------:|:--------:|:--------:|:--------:| -->
 |  Title  |   Venue  |   Date   |   Code   | 
 |:--------|:--------:|:--------:|:--------:|
+| [**WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**](https://arxiv.org/abs/2612.40532) | arXiv | 2026-12-24 | [Project](https://worldengine.ai/wedex/) ![Star](https://img.shields.io/github/stars/worldEngineDev/WEDex-Harness?style=social&label=Star) [GitHub](https://github.com/worldEngineDev/WEDex-Harness) | |
 | [**WorldLeague: Benchmarking Physical Agency**](https://arxiv.org/abs/2611.30989) | arXiv | 2026-11-23 | ![Star](https://img.shields.io/github/stars/xyangzhou/WorldLeague?style=social&label=Star) [GitHub](https://github.com/xyangzhou/WorldLeague) | |
 | [**RobotAgentBench: Towards Open-world Robot Autonomy**](https://arxiv.org/abs/2610.34649) | arXiv | 2026-10-26 | ![Star](https://img.shields.io/github/stars/AetherLabsAI/RobotAgentBench?style=social&label=Star) [GitHub](https://github.com/AetherLabsAI/RobotAgentBench) | |
 | [**LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation**](https://arxiv.org/abs/2609.39507) | arXiv | 2026-09-30 | ![Star](https://img.shields.io/github/stars/dzj441/Libero-Agent?style=social&label=Star) [GitHub](https://github.com/dzj441/Libero-Agent) | |
