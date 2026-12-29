@@ -1004,6 +1004,7 @@
 | [**RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models**](https://www.arxiv.org/abs/2508.02062) | CoRL 2025 | 2025-08-04 | ![Star](https://img.shields.io/github/stars/ricl-vla/ricl_openpi?style=social&label=Star) [GitHub](https://github.com/ricl-vla/ricl_openpi) | In-Context VLA |
 | [**VLA Model-Expert Collaboration for Bi-directional Manipulation Learning**](https://arxiv.org/abs/2503.04163) | arXiv | 2025-03-06 | [Project](https://aoqunjin.github.io/Expert-VLA/) |  |
 | _Inference_ |
+| [**Improving Generalist Policies via Contrastive Flow at Test-Time**](https://arxiv.org/abs/2612.27445) | arXiv | 2026-12-16 | ![Star](https://img.shields.io/github/stars/dwipddalal/ContrastFlow?style=social&label=Star) [GitHub](https://github.com/dwipddalal/ContrastFlow) |  |
 | [**RoboPace: Contact-Aware Time-Optimal Retiming for Action-Chunk Policies**](https://arxiv.org/abs/2610.09696) | arXiv | 2026-10-07 | [Project](https://robopace.airoa.io/) |  |
 | [**FabriMAE I Trust Myself? Self-Evaluating VLA Action Generation with Markov Attention Entropy**](https://arxiv.org/abs/2608.16697) | arXiv | 2026-08-17 | ![Star](https://img.shields.io/github/stars/aniri15/FabriMAE-Self-Evaluating-VLA?style=social&label=Star) [GitHub](https://github.com/aniri15/FabriMAE-Self-Evaluating-VLA) |  |
 | [**Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement**](https://arxiv.org/abs/2607.06370) | arXiv | 2026-07-07 | - |  |
